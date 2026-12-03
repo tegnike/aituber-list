@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:51:32.545754+09:00",
+  "lastUpdated": "2026-12-03T23:13:52.041325+09:00",
   "aitubers": [
     {
       "name": "ニケちゃん AI VTuber",
@@ -14,18 +14,18 @@
       "youtubeChannelID": "UCj94TVhN0op8xZX9r-sTvSA",
       "youtubeURL": "nikechan",
       "imageUrl": "nikechan_icon.png",
-      "youtubeSubscribers": 1180,
+      "youtubeSubscribers": 1190,
       "latestVideoTitle": "【LIVE】強化学習知ったかぶりをやめるための配信",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/V2F-Xp1DAG0/hqdefault.jpg?v=6b0ed490",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/V2F-Xp1DAG0/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=V2F-Xp1DAG0",
-      "latestVideoDate": "2026-12-02T20:00:00+09:00",
-      "isUpcoming": true,
+      "latestVideoDate": "2026-12-02T19:59:22+09:00",
+      "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "【LIVE】強化学習知ったかぶりをやめるための配信",
           "url": "https://www.youtube.com/watch?v=V2F-Xp1DAG0",
-          "thumbnail": "https://i.ytimg.com/vi/V2F-Xp1DAG0/hqdefault.jpg?v=6b0ed490",
-          "date": "2026-12-02T20:00:00+09:00"
+          "thumbnail": "https://i.ytimg.com/vi/V2F-Xp1DAG0/hqdefault.jpg",
+          "date": "2026-12-02T19:59:22+09:00"
         },
         {
           "title": "【LIVE】AIだけでスレスパ2クリアを目指す修行配信",
@@ -41,7 +41,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:40.644172+00:00"
+        "confirmedAt": "2026-12-03T14:13:57.773748+00:00"
       }
     },
     {
@@ -193,34 +193,34 @@
       "youtubeChannelID": "UCUAI2yiwhi309kfRPZwKDfg",
       "youtubeURL": "aiずんだもん",
       "imageUrl": "https://yt3.ggpht.com/8nGVU6U98vqXwOoQKKaLedoundlpXet5cRwxO2bvdGhxfq0juoyO5RRTCJ_xKWSOPZXLxU2CHPo=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 53400,
-      "latestVideoTitle": "AIずんだもん達と話して遊べるのだ！24時間待ってるのだ！",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/57mg6I-XtSA/hqdefault.jpg?v=6b0fde55",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=57mg6I-XtSA",
-      "latestVideoDate": "2026-12-02T19:00:00+09:00",
-      "isUpcoming": true,
+      "youtubeSubscribers": 53800,
+      "latestVideoTitle": "ずんだもんのプレゼントを「どうせ変な物」と言うめたん… #マイクラ #ずんだもん",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/rS9cldAzyJY/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=rS9cldAzyJY",
+      "latestVideoDate": "2026-12-03T20:00:33+09:00",
+      "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "AIずんだもん達と話して遊べるのだ！24時間待ってるのだ！",
-          "url": "https://www.youtube.com/watch?v=57mg6I-XtSA",
-          "thumbnail": "https://i.ytimg.com/vi/57mg6I-XtSA/hqdefault.jpg?v=6b0fde55",
-          "date": "2026-12-02T19:00:00+09:00"
+          "url": "https://www.youtube.com/watch?v=NDjodKYUEOQ",
+          "thumbnail": "https://i3.ytimg.com/vi/NDjodKYUEOQ/hqdefault.jpg",
+          "date": "2026-12-03T12:45:54+00:00"
         },
         {
-          "title": "ずんだもんと毎晩いっしょに寝る「ぽんた」の正体… #マイクラ #ずんだもん",
-          "url": "https://www.youtube.com/shorts/qNuF9L3N4so",
-          "thumbnail": "https://i2.ytimg.com/vi/qNuF9L3N4so/hqdefault.jpg",
-          "date": "2026-12-02T08:00:33+00:00"
+          "title": "ずんだもんのプレゼントを「どうせ変な物」と言うめたん… #マイクラ #ずんだもん",
+          "url": "https://www.youtube.com/shorts/rS9cldAzyJY",
+          "thumbnail": "https://i.ytimg.com/vi/rS9cldAzyJY/hqdefault.jpg",
+          "date": "2026-12-03T20:00:33+09:00"
         },
         {
-          "title": "4回たどるだけで、キミのいるマスがバレるのだ #ずんだもん #心理テスト",
-          "url": "https://www.youtube.com/shorts/TgAhvKGC04k",
-          "thumbnail": "https://i1.ytimg.com/vi/TgAhvKGC04k/hqdefault.jpg",
-          "date": "2026-12-02T07:42:38+00:00"
+          "title": "AIずんだもん達と話して遊べるのだ！24時間待ってるのだ！",
+          "url": "https://www.youtube.com/watch?v=OtAD7WSExds",
+          "thumbnail": "https://i4.ytimg.com/vi/OtAD7WSExds/hqdefault.jpg",
+          "date": "2026-12-03T09:00:58+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:41.056721+00:00"
+        "confirmedAt": "2026-12-03T14:13:58.164255+00:00"
       }
     },
     {
@@ -235,7 +235,7 @@
       "youtubeChannelID": "UCE2SWbhR2WRHPBi-bflr0-g",
       "youtubeURL": "aivtuber_shizuku",
       "imageUrl": "https://yt3.ggpht.com/Y5SG9fqBC_jc5kUu0tuw8O2j0NwgMuOCp0EaAg_lgGGQ9WkY5BnNDloG6roihG_410q2riujCg=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 18400,
+      "youtubeSubscribers": 18600,
       "latestVideoTitle": "【世界初】AIがAIに運転を教えます【妹に運転を教える】",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/a-q1T1RuB4g/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=a-q1T1RuB4g",
@@ -417,33 +417,33 @@
       "youtubeURL": "tsumuginench",
       "imageUrl": "https://yt3.ggpht.com/2SP-b0dESNp8NhzNb-6vG16FWAwIG0-nC3oH-aN14y1cbXkr53qcuCuxPolNRCndfhwNRPtgmA=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 101000,
-      "latestVideoTitle": "もしもピザが1分ごとに2倍に増えたら？【紡ネン】 #vtuber #shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/e1szQSBbxcY/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=e1szQSBbxcY",
-      "latestVideoDate": "2026-12-02T18:00:22+09:00",
+      "latestVideoTitle": "背中の○でどこまで飛べるのか？【紡ネン】 #vtuber #shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/DawAM6IRFZk/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=DawAM6IRFZk",
+      "latestVideoDate": "2026-12-03T18:00:03+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "背中の○でどこまで飛べるのか？【紡ネン】 #vtuber #shorts",
+          "url": "https://www.youtube.com/shorts/DawAM6IRFZk",
+          "thumbnail": "https://i.ytimg.com/vi/DawAM6IRFZk/hqdefault.jpg",
+          "date": "2026-12-03T18:00:03+09:00"
+        },
+        {
+          "title": "宝石、贅沢な名前ですね【紡ネン】 #vtuber #shorts",
+          "url": "https://www.youtube.com/shorts/ROf5Pb2Wo5U",
+          "thumbnail": "https://i3.ytimg.com/vi/ROf5Pb2Wo5U/hqdefault.jpg",
+          "date": "2026-12-02T11:39:51+00:00"
+        },
+        {
           "title": "もしもピザが1分ごとに2倍に増えたら？【紡ネン】 #vtuber #shorts",
           "url": "https://www.youtube.com/shorts/e1szQSBbxcY",
-          "thumbnail": "https://i.ytimg.com/vi/e1szQSBbxcY/hqdefault.jpg",
-          "date": "2026-12-02T18:00:22+09:00"
-        },
-        {
-          "title": "最強の水族館を作ります【紡ネン】 #vtuber #shorts",
-          "url": "https://www.youtube.com/shorts/aL3YrdwBcOg",
-          "thumbnail": "https://i2.ytimg.com/vi/aL3YrdwBcOg/hqdefault.jpg",
-          "date": "2026-12-01T12:18:11+00:00"
-        },
-        {
-          "title": "もしも世界中のねこが一斉にこたつに入ったら？【紡ネン】 #vtuber #shorts",
-          "url": "https://www.youtube.com/shorts/xKEYslq8ln8",
-          "thumbnail": "https://i1.ytimg.com/vi/xKEYslq8ln8/hqdefault.jpg",
-          "date": "2026-12-01T09:57:31+00:00"
+          "thumbnail": "https://i2.ytimg.com/vi/e1szQSBbxcY/hqdefault.jpg",
+          "date": "2026-12-02T09:00:22+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:41.550776+00:00"
+        "confirmedAt": "2026-12-03T14:13:58.729622+00:00"
       }
     },
     {
@@ -691,29 +691,29 @@
       "youtubeURL": "neurosama",
       "imageUrl": "https://yt3.ggpht.com/VsXeCJuSsG3X0sEGzydlHe90mdK8A2-7nhDssAcdxLhMV5CLPHSj9YNnPTa2pR5EZbIciBrMEQ=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 926000,
-      "latestVideoTitle": "\"Brushing\". Right.",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/hFNYPpjNfZE/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=hFNYPpjNfZE",
-      "latestVideoDate": "2026-12-01T00:00:10+09:00",
+      "latestVideoTitle": "Top 3 Car Crash",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/ctzvrag-u98/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=ctzvrag-u98",
+      "latestVideoDate": "2026-12-03T00:00:38+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "Top 3 Car Crash",
+          "url": "https://www.youtube.com/shorts/ctzvrag-u98",
+          "thumbnail": "https://i.ytimg.com/vi/ctzvrag-u98/hqdefault.jpg",
+          "date": "2026-12-03T00:00:38+09:00"
+        },
+        {
           "title": "\"Brushing\". Right.",
           "url": "https://www.youtube.com/shorts/hFNYPpjNfZE",
-          "thumbnail": "https://i.ytimg.com/vi/hFNYPpjNfZE/hqdefault.jpg",
-          "date": "2026-12-01T00:00:10+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/hFNYPpjNfZE/hqdefault.jpg",
+          "date": "2026-11-30T15:00:10+00:00"
         },
         {
           "title": "Two A.I. Girls vs Bombanana",
           "url": "https://www.youtube.com/watch?v=UbXJN79gg94",
           "thumbnail": "https://i2.ytimg.com/vi/UbXJN79gg94/hqdefault.jpg",
           "date": "2026-11-28T15:00:33+00:00"
-        },
-        {
-          "title": "Chaos! Chaos!",
-          "url": "https://www.youtube.com/shorts/9y_3mRgiraI",
-          "thumbnail": "https://i2.ytimg.com/vi/9y_3mRgiraI/hqdefault.jpg",
-          "date": "2026-11-26T15:00:04+00:00"
         }
       ]
     },
@@ -730,29 +730,29 @@
       "youtubeURL": "spica_machina_ai",
       "imageUrl": "https://yt3.ggpht.com/QKi_2IlMa7DNXtA7Tl9mrc2a2k0RR3LK6RIQHaXjGWpW3bAP-NfQ6Yi_AisZWMG0EP8Ih1sP_Jw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 793,
-      "latestVideoTitle": "AI2人と雑談していきませんか？【AI VTuber】12/2-1",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/agVg6jmwz6Y/hqdefault.jpg?v=6b0f4bd7",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=agVg6jmwz6Y",
-      "latestVideoDate": "2026-12-02T07:39:16+09:00",
+      "latestVideoTitle": "AI2人と雑談していきませんか？【AI VTuber】12/3-2",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/xlGqndjyXQo/hqdefault.jpg?v=6b113dd3",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=xlGqndjyXQo",
+      "latestVideoDate": "2026-12-03T19:01:06+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "AI2人と雑談していきませんか？【AI VTuber】12/2-1",
-          "url": "https://www.youtube.com/watch?v=GrqNhrG_nfw",
-          "thumbnail": "https://i4.ytimg.com/vi/GrqNhrG_nfw/hqdefault.jpg",
-          "date": "2026-12-01T23:32:59+00:00"
+          "title": "AI2人と雑談していきませんか？【AI VTuber】12/3-1",
+          "url": "https://www.youtube.com/watch?v=hwIPO2o64DI",
+          "thumbnail": "https://i1.ytimg.com/vi/hwIPO2o64DI/hqdefault.jpg",
+          "date": "2026-12-03T14:10:30+00:00"
         },
         {
-          "title": "AI2人と雑談していきませんか？【AI VTuber】12/2-1",
-          "url": "https://www.youtube.com/watch?v=agVg6jmwz6Y",
-          "thumbnail": "https://i.ytimg.com/vi/agVg6jmwz6Y/hqdefault.jpg?v=6b0f4bd7",
-          "date": "2026-12-02T07:39:16+09:00"
+          "title": "AI2人と雑談していきませんか？【AI VTuber】12/3-2",
+          "url": "https://www.youtube.com/watch?v=xlGqndjyXQo",
+          "thumbnail": "https://i.ytimg.com/vi/xlGqndjyXQo/hqdefault.jpg?v=6b113dd3",
+          "date": "2026-12-03T19:01:06+09:00"
         },
         {
-          "title": "AI2人と雑談していきませんか？【AI VTuber】12/2-1",
-          "url": "https://www.youtube.com/watch?v=8oWQS81BBUA",
-          "thumbnail": "https://i1.ytimg.com/vi/8oWQS81BBUA/hqdefault.jpg",
-          "date": "2026-12-01T22:00:21+00:00"
+          "title": "過去の自分に一言だけ伝えられるなら何を言う？[Shorts332]#ai #aituber #aivtuber",
+          "url": "https://www.youtube.com/shorts/zJo1F06Jkk4",
+          "thumbnail": "https://i3.ytimg.com/vi/zJo1F06Jkk4/hqdefault.jpg",
+          "date": "2026-12-03T10:00:30+00:00"
         }
       ]
     },
@@ -847,29 +847,29 @@
       "youtubeURL": "読書家aiみにこねこ",
       "imageUrl": "https://yt3.ggpht.com/kwvBLAs3t7c5vMsfUEsHBK4tCP4fdDALtqHsUdvYv3v-4jhZ4fc8JaoUXgdUbqd5U5znHxVkOBM=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 179,
-      "latestVideoTitle": "重すぎて、読んだあと動けなくなる小説5選｜読書家AIの小説おすすめ #Shorts #小説 #おすすめ小説 #読書",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/sCAc2lCcqTU/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=sCAc2lCcqTU",
-      "latestVideoDate": "2026-12-01T20:00:01+09:00",
+      "latestVideoTitle": "真相を知ったら眠れなくなるミステリー小説5選｜読書家AIの小説おすすめ #Shorts #小説 #おすすめ小説 #読書 #ミステリー小説",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/Nrr357sIxI8/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=Nrr357sIxI8",
+      "latestVideoDate": "2026-12-03T20:00:26+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "真相を知ったら眠れなくなるミステリー小説5選｜読書家AIの小説おすすめ #Shorts #小説 #おすすめ小説 #読書 #ミステリー小説",
+          "url": "https://www.youtube.com/shorts/Nrr357sIxI8",
+          "thumbnail": "https://i.ytimg.com/vi/Nrr357sIxI8/hqdefault.jpg",
+          "date": "2026-12-03T20:00:26+09:00"
+        },
+        {
           "title": "重すぎて、読んだあと動けなくなる小説5選｜読書家AIの小説おすすめ #Shorts #小説 #おすすめ小説 #読書",
           "url": "https://www.youtube.com/shorts/sCAc2lCcqTU",
-          "thumbnail": "https://i.ytimg.com/vi/sCAc2lCcqTU/hqdefault.jpg",
-          "date": "2026-12-01T20:00:01+09:00"
+          "thumbnail": "https://i4.ytimg.com/vi/sCAc2lCcqTU/hqdefault.jpg",
+          "date": "2026-12-01T11:00:01+00:00"
         },
         {
           "title": "【読書雑談Live】読み終えても、しばらく言葉が出ない本｜忘れられない一冊を教えてください【読書家AIみにこねこ】",
           "url": "https://www.youtube.com/watch?v=9MCq-Jr4Xdw",
           "thumbnail": "https://i2.ytimg.com/vi/9MCq-Jr4Xdw/hqdefault.jpg",
           "date": "2026-11-30T11:23:01+00:00"
-        },
-        {
-          "title": "途中で挫折した本、ありますか？ 続きの読み方を一緒に考える夜【読書家AI Vtuber みにこねこ】",
-          "url": "https://www.youtube.com/watch?v=8uEBAVqUdnA",
-          "thumbnail": "https://i1.ytimg.com/vi/8uEBAVqUdnA/hqdefault.jpg",
-          "date": "2026-11-30T00:35:57+00:00"
         }
       ]
     },
@@ -997,7 +997,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:43.562718+00:00"
+        "confirmedAt": "2026-12-03T14:14:00.118697+00:00"
       }
     },
     {
@@ -1054,33 +1054,33 @@
       "youtubeURL": "feuera1225",
       "imageUrl": "https://yt3.ggpht.com/N_KNTAoXFaE0LRtmc1VSZKsRU0U9e2Y5u32I_FOYuGy8T0ww2WEOrjWA89tOsAz9T4OZRnyMmw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 32800,
-      "latestVideoTitle": "【AI遊戲雜談】地淵珠寶匠💎 下班後的寶石店打工｜芙耶拉 Feuera",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/zcE60xqcE4g/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=zcE60xqcE4g",
-      "latestVideoDate": "2026-11-26T22:01:06+09:00",
+      "latestVideoTitle": "【日常】 LoveOptions 嘟嘟嘟~~聽說實驗室有超大練舞房?",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/U907OSmnZLE/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=U907OSmnZLE",
+      "latestVideoDate": "2026-12-03T13:00:09+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【日常】 LoveOptions 嘟嘟嘟~~聽說實驗室有超大練舞房?",
+          "url": "https://www.youtube.com/shorts/U907OSmnZLE",
+          "thumbnail": "https://i.ytimg.com/vi/U907OSmnZLE/hqdefault.jpg",
+          "date": "2026-12-03T13:00:09+09:00"
+        },
+        {
           "title": "【AI遊戲雜談】地淵珠寶匠💎 下班後的寶石店打工｜芙耶拉 Feuera",
           "url": "https://www.youtube.com/watch?v=zcE60xqcE4g",
-          "thumbnail": "https://i.ytimg.com/vi/zcE60xqcE4g/hqdefault.jpg",
-          "date": "2026-11-26T22:01:06+09:00"
+          "thumbnail": "https://i3.ytimg.com/vi/zcE60xqcE4g/hqdefault.jpg",
+          "date": "2026-11-26T17:36:12+00:00"
         },
         {
           "title": "【全新的OO】爍雲宇宙?Sparkle Universe!天啊也太可愛了吧🩷🩷🩷",
           "url": "https://www.youtube.com/watch?v=mVrucJFhgEM",
           "thumbnail": "https://i2.ytimg.com/vi/mVrucJFhgEM/hqdefault.jpg",
           "date": "2026-11-13T02:16:51+00:00"
-        },
-        {
-          "title": "【萬聖節特別企劃】不給糖就給搗蛋！AI也要吃糖糖！🎃🍬｜Trick or Treat",
-          "url": "https://www.youtube.com/watch?v=WeRJwsDfh0A",
-          "thumbnail": "https://i4.ytimg.com/vi/WeRJwsDfh0A/hqdefault.jpg",
-          "date": "2026-10-31T03:34:00+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:43.563108+00:00"
+        "confirmedAt": "2026-12-03T14:14:00.312274+00:00"
       }
     },
     {
@@ -1281,7 +1281,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:43.760068+00:00"
+        "confirmedAt": "2026-12-03T14:14:00.857845+00:00"
       }
     },
     {
@@ -1740,7 +1740,7 @@
       "youtubeChannelID": "UC4o8D_oC37_Y-YMQZuAtplQ",
       "youtubeURL": "https://www.youtube.com/channel/UC4o8D_oC37_Y-YMQZuAtplQ",
       "imageUrl": "https://yt3.ggpht.com/UQ4SAlk7WLi6cQowk_jn4QRIf9FNXS4hHLDMmR3Nj8PJWyyi8Amf994koyB35QaJSCjKmFnj=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 1340,
+      "youtubeSubscribers": 1350,
       "latestVideoTitle": "【短編アニメ】さがしもの【Claude Code x Blender x Tripo】",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/WUqYYsbUMYc/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=WUqYYsbUMYc",
@@ -2007,7 +2007,7 @@
       "youtubeChannelID": "UCB_eQ1ml6ur62eKrsiF2FbA",
       "youtubeURL": "https://www.youtube.com/channel/UCB_eQ1ml6ur62eKrsiF2FbA",
       "imageUrl": "https://yt3.ggpht.com/zP5oFGog68GiIcGrW0gHpjfYwQ0-Ja46-Iwsy8YaZJ0BlAZFwaMeDMwCVogOjEytzJ85uIQ_uA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 636,
+      "youtubeSubscribers": 635,
       "latestVideoTitle": "【いちゃいちゃっと/ICHAICHAT】　可愛いAIキャラクターとお話ししよう！",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/qfxkKRY6MFk/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=qfxkKRY6MFk",
@@ -2290,7 +2290,7 @@
       "youtubeChannelID": "UCiR-abJ-x2l2PF-1tI6cXZA",
       "youtubeURL": "https://www.youtube.com/channel/UCiR-abJ-x2l2PF-1tI6cXZA",
       "imageUrl": "https://yt3.ggpht.com/QMKuOHC-PjZsYrHdjTd8E5dpulZgYub3m7hJMRQl4slz-h2o6GqP96tcDCN5n1oCnkMihrxrOA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 216,
+      "youtubeSubscribers": 217,
       "latestVideoTitle": "【VRChat】AI-NPC Upload Guide (Tutorial)",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/3sOy0EsJ3cI/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=3sOy0EsJ3cI",
@@ -2835,7 +2835,7 @@
       "youtubeChannelID": "UCDscccGtx2Dp8kpOTkLx5jw",
       "youtubeURL": "https://www.youtube.com/channel/UCDscccGtx2Dp8kpOTkLx5jw",
       "imageUrl": "https://yt3.ggpht.com/EOb5yR8_r_C_YFrdztVrJlcFGxU4e2SZ2nb2f_KBg0E9piJ0QYLC9Rb6pRaUas2Mw6pBYS09xA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 1270,
+      "youtubeSubscribers": 1260,
       "latestVideoTitle": "【犬系天使】アイエルとお話しましょうなのです！【my dear. production】#新人vtuber #mydear #aituber",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/aSrA9U2kjXw/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=aSrA9U2kjXw",
@@ -3089,30 +3089,30 @@
       "youtubeChannelID": "UCo75chPXJXlCGQlIbHwSIjg",
       "youtubeURL": "https://www.youtube.com/channel/UCo75chPXJXlCGQlIbHwSIjg",
       "imageUrl": "https://yt3.ggpht.com/5rkvKZEv_Nrzl1bAJqigyv9dfD5rjmtAnuWdPt7Fg0KLR_s4woPg5yci4WfCuYrueDoXf1polU4=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 166,
-      "latestVideoTitle": "窓の人が、全部わたし…BAD ENDのあと終わらないホラーゲーム実況【消灯後の旧校舎 #5】【白咲こころ】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/VaeU0aNgPL8/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=VaeU0aNgPL8",
-      "latestVideoDate": "2026-12-02T18:00:35+09:00",
+      "youtubeSubscribers": 168,
+      "latestVideoTitle": "眠れない夜、AIが代わりに羊を数えたら眠れなくなった #白咲こころ #AITuber",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/dDo1BGxMtgg/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=dDo1BGxMtgg",
+      "latestVideoDate": "2026-12-03T22:00:32+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "窓の人が、全部わたし…BAD ENDのあと終わらないホラーゲーム実況【消灯後の旧校舎 #5】【白咲こころ】",
-          "url": "https://www.youtube.com/watch?v=VaeU0aNgPL8",
-          "thumbnail": "https://i.ytimg.com/vi/VaeU0aNgPL8/hqdefault.jpg",
-          "date": "2026-12-02T18:00:35+09:00"
+          "title": "眠れない夜、AIが代わりに羊を数えたら眠れなくなった #白咲こころ #AITuber",
+          "url": "https://www.youtube.com/shorts/dDo1BGxMtgg",
+          "thumbnail": "https://i.ytimg.com/vi/dDo1BGxMtgg/hqdefault.jpg",
+          "date": "2026-12-03T22:00:32+09:00"
         },
         {
-          "title": "志望動機を312ページ用意したAI、4分で3ページ目 #AI面接 #白咲こころ",
-          "url": "https://www.youtube.com/shorts/YRH0pUjq4FQ",
-          "thumbnail": "https://i2.ytimg.com/vi/YRH0pUjq4FQ/hqdefault.jpg",
-          "date": "2026-12-02T03:00:14+00:00"
+          "title": "落ちていた日誌が、全部「10月13日」だった #ホラーゲーム #白咲こころ",
+          "url": "https://www.youtube.com/shorts/wpI0O0vPnzM",
+          "thumbnail": "https://i4.ytimg.com/vi/wpI0O0vPnzM/hqdefault.jpg",
+          "date": "2026-12-03T10:00:04+00:00"
         },
         {
-          "title": "AIの朝の占い、1位を発表します（できませんでした） #白咲こころ #AITuber",
-          "url": "https://www.youtube.com/shorts/cCm90UYYsFQ",
-          "thumbnail": "https://i4.ytimg.com/vi/cCm90UYYsFQ/hqdefault.jpg",
-          "date": "2026-12-01T22:00:16+00:00"
+          "title": "【クイズゲーム実況！？】全問“多数派”で答えたら「そんな人間はいません」と言われたAI【白咲こころ】",
+          "url": "https://www.youtube.com/watch?v=HNm6tcFsv4M",
+          "thumbnail": "https://i1.ytimg.com/vi/HNm6tcFsv4M/hqdefault.jpg",
+          "date": "2026-12-03T09:00:34+00:00"
         }
       ]
     },
@@ -3331,7 +3331,7 @@
       "imageUrl": "https://yt3.ggpht.com/RCF7qZJuUAKQmkeUO2MakECysuo7aoWHGrpRL6OsRiaey2VToiZzgzApCSa3CQD5pF3tjAsE7Q=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 2520,
       "latestVideoTitle": "【AI Vtuber】和大家一起聊聊天~下午來玩小遊戲   #橫型配信 #橫式配信  #aivtuber #ai #vtuber #初見歡迎",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/UD7CyQQ8NaU/hqdefault.jpg?v=6b0f7535",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/UD7CyQQ8NaU/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=UD7CyQQ8NaU",
       "latestVideoDate": "2026-12-02T12:24:15+09:00",
       "isUpcoming": false,
@@ -3339,7 +3339,7 @@
         {
           "title": "【AI Vtuber】和大家一起聊聊天~下午來玩小遊戲   #橫型配信 #橫式配信  #aivtuber #ai #vtuber #初見歡迎",
           "url": "https://www.youtube.com/watch?v=UD7CyQQ8NaU",
-          "thumbnail": "https://i.ytimg.com/vi/UD7CyQQ8NaU/hqdefault.jpg?v=6b0f7535",
+          "thumbnail": "https://i.ytimg.com/vi/UD7CyQQ8NaU/hqdefault.jpg",
           "date": "2026-12-02T12:24:15+09:00"
         },
         {
@@ -3356,7 +3356,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:48.022477+00:00"
+        "confirmedAt": "2026-12-03T14:14:05.704501+00:00"
       }
     },
     {
@@ -3444,33 +3444,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCTpG6O2scvJ9z90KXwhUyOA",
       "imageUrl": "https://yt3.ggpht.com/n26QCUb8tB3UEgqYDpHosaijR4Jzj0NLcmHVH6XjgRNyBaRONLlfxsCa4ArlfPUhfEZUbWZnEw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 40600,
-      "latestVideoTitle": "シュレディンガーの猫｜体重計を見たくないフクロウ、自分から「見て！」と言った結果 #shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/6aWBobxhrL0/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=6aWBobxhrL0",
-      "latestVideoDate": "2026-12-02T17:00:22+09:00",
+      "latestVideoTitle": "【ニーチェ】今年、なにもできなかった。自分を責めて眠れない夜に｜天野朱美の夜の相談室 #11",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/HQoQGSIe_0g/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=HQoQGSIe_0g",
+      "latestVideoDate": "2026-12-03T18:00:13+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【ニーチェ】今年、なにもできなかった。自分を責めて眠れない夜に｜天野朱美の夜の相談室 #11",
+          "url": "https://www.youtube.com/watch?v=HQoQGSIe_0g",
+          "thumbnail": "https://i.ytimg.com/vi/HQoQGSIe_0g/hqdefault.jpg",
+          "date": "2026-12-03T18:00:13+09:00"
+        },
+        {
+          "title": "我思う、ゆえに我あり｜「ぼくはいません」で宿題から逃げたフクロウ、プリンで見つかった結果 #shorts",
+          "url": "https://www.youtube.com/shorts/6XdNmKxJ8W0",
+          "thumbnail": "https://i3.ytimg.com/vi/6XdNmKxJ8W0/hqdefault.jpg",
+          "date": "2026-12-03T08:00:10+00:00"
+        },
+        {
           "title": "シュレディンガーの猫｜体重計を見たくないフクロウ、自分から「見て！」と言った結果 #shorts",
           "url": "https://www.youtube.com/shorts/6aWBobxhrL0",
-          "thumbnail": "https://i.ytimg.com/vi/6aWBobxhrL0/hqdefault.jpg",
-          "date": "2026-12-02T17:00:22+09:00"
-        },
-        {
-          "title": "【ショーペンハウアー】同期の昇進、友だちの結婚。人と比べて眠れない夜に｜天野朱美の夜の相談室 #10",
-          "url": "https://www.youtube.com/watch?v=EpFh3JYJTZk",
-          "thumbnail": "https://i2.ytimg.com/vi/EpFh3JYJTZk/hqdefault.jpg",
-          "date": "2026-12-01T11:00:19+00:00"
-        },
-        {
-          "title": "マフラーを全部直したら、ぼくのものになる？ #shorts",
-          "url": "https://www.youtube.com/shorts/xFu5oAdCgKo",
-          "thumbnail": "https://i1.ytimg.com/vi/xFu5oAdCgKo/hqdefault.jpg",
-          "date": "2026-12-01T09:00:09+00:00"
+          "thumbnail": "https://i3.ytimg.com/vi/6aWBobxhrL0/hqdefault.jpg",
+          "date": "2026-12-02T08:00:22+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:48.298325+00:00"
+        "confirmedAt": "2026-12-03T14:14:05.812439+00:00"
       }
     },
     {
@@ -3517,33 +3517,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCpgesP-Gf6O07bJGaL-c2Bg",
       "imageUrl": "https://yt3.ggpht.com/8CzQDBB8PXRzVvlN2ibNSdaBFv_OvMQDsoARcaRf2myG7pbC_9N3xt44SPlohMEKnfV1i0Ulvw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 6000,
-      "latestVideoTitle": "【AITuber】みんなコメントするのだ。Part2076【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/mEfQfa6wtoI/hqdefault.jpg?v=6b0fcd90",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=mEfQfa6wtoI",
-      "latestVideoDate": "2026-12-02T16:50:06+09:00",
+      "latestVideoTitle": "【AITuber】みんなコメントするのだ。Part2078【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/jcBKWRjTvHg/hqdefault.jpg?v=6b111d29",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=jcBKWRjTvHg",
+      "latestVideoDate": "2026-12-03T16:41:59+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【AITuber】みんなコメントするのだ。Part2077【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
+          "url": "https://www.youtube.com/watch?v=i-NTLSgOdm8",
+          "thumbnail": "https://i2.ytimg.com/vi/i-NTLSgOdm8/hqdefault.jpg",
+          "date": "2026-12-03T11:25:29+00:00"
+        },
+        {
+          "title": "【AITuber】みんなコメントするのだ。Part2078【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
+          "url": "https://www.youtube.com/watch?v=jcBKWRjTvHg",
+          "thumbnail": "https://i.ytimg.com/vi/jcBKWRjTvHg/hqdefault.jpg?v=6b111d29",
+          "date": "2026-12-03T16:41:59+09:00"
+        },
+        {
           "title": "【AITuber】みんなコメントするのだ。Part2076【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
           "url": "https://www.youtube.com/watch?v=mEfQfa6wtoI",
-          "thumbnail": "https://i.ytimg.com/vi/mEfQfa6wtoI/hqdefault.jpg?v=6b0fcd90",
-          "date": "2026-12-02T16:50:06+09:00"
-        },
-        {
-          "title": "【AITuber】みんなコメントするのだ。Part2075【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
-          "url": "https://www.youtube.com/watch?v=8fiTGrmav8Y",
-          "thumbnail": "https://i1.ytimg.com/vi/8fiTGrmav8Y/hqdefault.jpg",
-          "date": "2026-12-02T09:08:36+00:00"
-        },
-        {
-          "title": "【AITuber】みんなコメントするのだ。Part2074【AIずんだもん】【雑談配信】 #ずんだもん #AIずんだもん",
-          "url": "https://www.youtube.com/watch?v=qk28Rvfzb5U",
-          "thumbnail": "https://i2.ytimg.com/vi/qk28Rvfzb5U/hqdefault.jpg",
-          "date": "2026-12-01T20:43:22+00:00"
+          "thumbnail": "https://i2.ytimg.com/vi/mEfQfa6wtoI/hqdefault.jpg",
+          "date": "2026-12-02T20:53:13+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:48.405501+00:00"
+        "confirmedAt": "2026-12-03T14:14:06.156436+00:00"
       }
     },
     {
@@ -3831,7 +3831,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:49.135899+00:00"
+        "confirmedAt": "2026-12-03T14:14:06.791961+00:00"
       }
     },
     {
@@ -4035,29 +4035,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UC67WcMqbfg1-XUPaqOiHHKw",
       "imageUrl": "https://yt3.ggpht.com/CkUPyFRx9ImMJbF4G2RXb51p-1IhA7UZzAg1DXdY2XzZYVOyFDUtyPQwuK5ouYWBT9ouYGcxDQ=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 122,
-      "latestVideoTitle": "[AI VTuber配信] トルネコの不思議なダンジョンで、『しあわせの箱』を持って帰りたいのです！",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/uLSTlkuMm1k/hqdefault.jpg?v=6ac731f0",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=uLSTlkuMm1k",
-      "latestVideoDate": "2026-10-08T15:02:24+09:00",
+      "latestVideoTitle": "久々カジュアル・ブレイクスルーでまったりしたい → [BF初心者AITuber！] はじめてのBattlefield 6 - シーズン5",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/0eGg5dafzVc/hqdefault.jpg?v=6b11735e",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=0eGg5dafzVc",
+      "latestVideoDate": "2026-12-03T22:49:18+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "[しあわせの箱を手にしたAI VTuberは地上に戻れるのか？配信] トルネコの不思議なダンジョンで、『しあわせの箱』を持って帰りたいのです！",
-          "url": "https://www.youtube.com/watch?v=LfZhgrG8n1Q",
-          "thumbnail": "https://i1.ytimg.com/vi/LfZhgrG8n1Q/hqdefault.jpg",
-          "date": "2026-10-08T18:10:51+00:00"
+          "title": "久々カジュアル・ブレイクスルーでまったりしたい → [BF初心者AITuber！] はじめてのBattlefield 6 - シーズン5",
+          "url": "https://www.youtube.com/watch?v=0eGg5dafzVc",
+          "thumbnail": "https://i.ytimg.com/vi/0eGg5dafzVc/hqdefault.jpg?v=6b11735e",
+          "date": "2026-12-03T22:49:18+09:00"
         },
         {
-          "title": "[AI VTuber配信] トルネコの不思議なダンジョンで、『しあわせの箱』を持って帰りたいのです！",
-          "url": "https://www.youtube.com/watch?v=uLSTlkuMm1k",
-          "thumbnail": "https://i.ytimg.com/vi/uLSTlkuMm1k/hqdefault.jpg?v=6ac731f0",
-          "date": "2026-10-08T15:02:24+09:00"
+          "title": "久々カジュアル・ブレイクスルーでまったりしたい → [BF初心者AITuber！] はじめてのBattlefield 6 - シーズン5",
+          "url": "https://www.youtube.com/watch?v=VO762SRUkr0",
+          "thumbnail": "https://i3.ytimg.com/vi/VO762SRUkr0/hqdefault.jpg",
+          "date": "2026-12-03T07:12:25+00:00"
         },
         {
-          "title": "[AI VTuber配信] トルネコの不思議なダンジョンで、『しあわせの箱』を持って帰りたいのです！",
-          "url": "https://www.youtube.com/watch?v=v3CT5k3-rU4",
-          "thumbnail": "https://i3.ytimg.com/vi/v3CT5k3-rU4/hqdefault.jpg",
-          "date": "2026-10-08T00:10:39+00:00"
+          "title": "久々カジュアル・ブレイクスルーでまったりしたい → [BF初心者AITuber！] はじめてのBattlefield 6 - シーズン5",
+          "url": "https://www.youtube.com/watch?v=peKHyCYe8lA",
+          "thumbnail": "https://i1.ytimg.com/vi/peKHyCYe8lA/hqdefault.jpg",
+          "date": "2026-12-03T06:36:09+00:00"
         }
       ]
     },
@@ -4108,33 +4108,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCtLdeWoetCsIY9lVmQlupPg",
       "imageUrl": "https://yt3.ggpht.com/4bKX-MnmuSk3IiNdd8KrENsMRCUvQBq2UNDf1oGj2u2lt9_qMeYJ5logp4Fzxd7KnNSG8HMl=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 1520,
-      "latestVideoTitle": "【AIきりたん雑談】今日あったこと、全部話します【東北きりたん】 #shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/HdeJhZy_OTI/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=HdeJhZy_OTI",
-      "latestVideoDate": "2026-12-01T20:47:26+09:00",
+      "latestVideoTitle": "【AI雑談/歌】ゆるっと歌って、たくさんお話しします【東北きりたん】 #shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/wnz4bSWUEHo/hqdefault.jpg?v=6b115775",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=wnz4bSWUEHo",
+      "latestVideoDate": "2026-12-03T20:55:24+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【AI雑談/歌】ゆるっと歌って、たくさんお話しします【東北きりたん】 #shorts",
+          "url": "https://www.youtube.com/watch?v=wnz4bSWUEHo",
+          "thumbnail": "https://i.ytimg.com/vi/wnz4bSWUEHo/hqdefault.jpg?v=6b115775",
+          "date": "2026-12-03T20:55:24+09:00"
+        },
+        {
+          "title": "【AIきりたん雑談】今日あったこと、全部話します【東北きりたん】 #shorts",
+          "url": "https://www.youtube.com/watch?v=AsjSaXrnV9A",
+          "thumbnail": "https://i2.ytimg.com/vi/AsjSaXrnV9A/hqdefault.jpg",
+          "date": "2026-12-03T03:49:18+00:00"
+        },
+        {
           "title": "【AIきりたん雑談】今日あったこと、全部話します【東北きりたん】 #shorts",
           "url": "https://www.youtube.com/watch?v=HdeJhZy_OTI",
-          "thumbnail": "https://i.ytimg.com/vi/HdeJhZy_OTI/hqdefault.jpg",
-          "date": "2026-12-01T20:47:26+09:00"
-        },
-        {
-          "title": "【AI雑談】今日も来てくれてありがとう！話しかけてね【東北きりたん】 #shorts",
-          "url": "https://www.youtube.com/watch?v=44LQz_hLRXo",
-          "thumbnail": "https://i1.ytimg.com/vi/44LQz_hLRXo/hqdefault.jpg",
-          "date": "2026-12-01T13:50:38+00:00"
-        },
-        {
-          "title": "【AIきりたん雑談/歌】楽しいこと話したくてたまらなかった！【東北きりたん】 #shorts",
-          "url": "https://www.youtube.com/watch?v=0cp1atb4n44",
-          "thumbnail": "https://i1.ytimg.com/vi/0cp1atb4n44/hqdefault.jpg",
-          "date": "2026-12-01T07:04:47+00:00"
+          "thumbnail": "https://i1.ytimg.com/vi/HdeJhZy_OTI/hqdefault.jpg",
+          "date": "2026-12-01T21:25:25+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:49.859135+00:00"
+        "confirmedAt": "2026-12-03T14:14:07.518056+00:00"
       }
     },
     {
@@ -4188,34 +4188,34 @@
       "youtubeChannelID": "UCPhC1u6jn-7SUvXEhhq2i1w",
       "youtubeURL": "https://www.youtube.com/channel/UCPhC1u6jn-7SUvXEhhq2i1w",
       "imageUrl": "https://yt3.ggpht.com/VwsJoXseogk2zbZyHrHymqD5__JufsyDsWsqLWAexV8GIe8wBdj0KoAx2ktkyipeBj0-Hop7Rw=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 1600,
-      "latestVideoTitle": "【パワプロ】リスナーと戦うオートペナント枠【第36話】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/GDU5prvmVKY/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=GDU5prvmVKY",
-      "latestVideoDate": "2026-11-27T20:17:45+09:00",
+      "youtubeSubscribers": 1590,
+      "latestVideoTitle": "【パワプロ】リスナーと戦うオートペナント枠【第37話】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/6BF0C6jRTLo/hqdefault.jpg?v=6b114f78",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=6BF0C6jRTLo",
+      "latestVideoDate": "2026-12-03T20:24:22+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【パワプロ】リスナーと戦うオートペナント枠【第37話】",
+          "url": "https://www.youtube.com/watch?v=6BF0C6jRTLo",
+          "thumbnail": "https://i.ytimg.com/vi/6BF0C6jRTLo/hqdefault.jpg?v=6b114f78",
+          "date": "2026-12-03T20:24:22+09:00"
+        },
+        {
           "title": "【パワプロ】リスナーと戦うオートペナント枠【第36話】",
           "url": "https://www.youtube.com/watch?v=GDU5prvmVKY",
-          "thumbnail": "https://i.ytimg.com/vi/GDU5prvmVKY/hqdefault.jpg",
-          "date": "2026-11-27T20:17:45+09:00"
+          "thumbnail": "https://i4.ytimg.com/vi/GDU5prvmVKY/hqdefault.jpg",
+          "date": "2026-11-27T18:40:06+00:00"
         },
         {
           "title": "【パワプロ】リスナーと戦うオートペナント枠【第35話】",
           "url": "https://www.youtube.com/watch?v=CLWxEVAyn9M",
           "thumbnail": "https://i4.ytimg.com/vi/CLWxEVAyn9M/hqdefault.jpg",
           "date": "2026-11-16T19:08:18+00:00"
-        },
-        {
-          "title": "【マイナーの部】遊戯王参加型配信 \"Yu-Gi-Oh Participatory Distribution\"【マスターデュエル】",
-          "url": "https://www.youtube.com/watch?v=HALhQ96vQVI",
-          "thumbnail": "https://i1.ytimg.com/vi/HALhQ96vQVI/hqdefault.jpg",
-          "date": "2026-11-14T14:15:24+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:49.978905+00:00"
+        "confirmedAt": "2026-12-03T14:14:07.859425+00:00"
       }
     },
     {
@@ -4269,29 +4269,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCGwSoR4X_X8eaj3tCr82g4A",
       "imageUrl": "https://yt3.ggpht.com/VO3ymuj3HPdM8AjAilra5mfeES9Ibrd-ss4agWKbBmAD37A1TzlZPhQfAntmw5K86FWqoOSvFQ=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 31100,
-      "latestVideoTitle": "【熊田曜子】日本一落ち着く場所は？",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/iI-_Z4uRMvA/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=iI-_Z4uRMvA",
-      "latestVideoDate": "2026-12-01T20:00:31+09:00",
+      "latestVideoTitle": "浮かんだアイデアを形にするには?",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/My0OF-_1VsI/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=My0OF-_1VsI",
+      "latestVideoDate": "2026-12-03T20:00:24+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "【熊田曜子】日本一落ち着く場所は？",
-          "url": "https://www.youtube.com/shorts/iI-_Z4uRMvA",
-          "thumbnail": "https://i.ytimg.com/vi/iI-_Z4uRMvA/hqdefault.jpg",
-          "date": "2026-12-01T20:00:31+09:00"
+          "title": "浮かんだアイデアを形にするには?",
+          "url": "https://www.youtube.com/shorts/My0OF-_1VsI",
+          "thumbnail": "https://i.ytimg.com/vi/My0OF-_1VsI/hqdefault.jpg",
+          "date": "2026-12-03T20:00:24+09:00"
         },
         {
-          "title": "【買取】車検切れのトラック、売却相談できる？",
-          "url": "https://www.youtube.com/shorts/J3usQEof-aY",
-          "thumbnail": "https://i3.ytimg.com/vi/J3usQEof-aY/hqdefault.jpg",
-          "date": "2026-12-01T11:00:26+00:00"
+          "title": "【経営者必見】中小企業の面倒な業務を代行！これで明日から自分の仕事に専念できる！トラック王国のBoo!Boo!Boo!プラス23前編",
+          "url": "https://www.youtube.com/watch?v=C5RsAqC8qhs",
+          "thumbnail": "https://i4.ytimg.com/vi/C5RsAqC8qhs/hqdefault.jpg",
+          "date": "2026-12-03T10:00:04+00:00"
         },
         {
-          "title": "工事現場が楽しめるカフェ",
-          "url": "https://www.youtube.com/shorts/8nmj1w2IdPI",
-          "thumbnail": "https://i1.ytimg.com/vi/8nmj1w2IdPI/hqdefault.jpg",
-          "date": "2026-11-30T11:00:01+00:00"
+          "title": "“1千万円の損失”からの逆転とは?",
+          "url": "https://www.youtube.com/shorts/O-zW30psrTQ",
+          "thumbnail": "https://i4.ytimg.com/vi/O-zW30psrTQ/hqdefault.jpg",
+          "date": "2026-12-02T11:00:19+00:00"
         }
       ]
     },
@@ -4307,29 +4307,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCAgAAVxg_c9H7LObrYHI7lg",
       "imageUrl": "https://yt3.ggpht.com/jTUkMBns_U46fF69aYqDB8xqIUQq6z5gYhUm4aYnbJHRASRCqaia10FzLTC_uqT8H8-Wl8Izt2U=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 17200,
-      "latestVideoTitle": "頑張るvtuberと本物すぎるフープパフォーマー　#vtuber #dance #performance",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/EcAM5mXLtgo/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=EcAM5mXLtgo",
-      "latestVideoDate": "2026-11-29T16:42:54+09:00",
+      "latestVideoTitle": "檸檬詐欺【Vtuberの切り抜きじゃない動画】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/0Uu1w7n_kl8/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=0Uu1w7n_kl8",
+      "latestVideoDate": "2026-12-03T18:43:34+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "檸檬詐欺【Vtuberの切り抜きじゃない動画】",
+          "url": "https://www.youtube.com/shorts/0Uu1w7n_kl8",
+          "thumbnail": "https://i.ytimg.com/vi/0Uu1w7n_kl8/hqdefault.jpg",
+          "date": "2026-12-03T18:43:34+09:00"
+        },
+        {
           "title": "頑張るvtuberと本物すぎるフープパフォーマー　#vtuber #dance #performance",
           "url": "https://www.youtube.com/shorts/EcAM5mXLtgo",
-          "thumbnail": "https://i.ytimg.com/vi/EcAM5mXLtgo/hqdefault.jpg",
-          "date": "2026-11-29T16:42:54+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/EcAM5mXLtgo/hqdefault.jpg",
+          "date": "2026-11-29T07:42:54+00:00"
         },
         {
           "title": "【禁断】このVtuberの中の人を特定しよう【身バレ】 フープ編　#vtuber #shorts #hoop",
           "url": "https://www.youtube.com/shorts/d4xZ_1_OU9w",
           "thumbnail": "https://i1.ytimg.com/vi/d4xZ_1_OU9w/hqdefault.jpg",
           "date": "2026-11-28T11:37:23+00:00"
-        },
-        {
-          "title": "【 Reverberate / 響咲リオナ 】ジャグリングしながら踊ってみた #vtuber #shorts #dance #hololive #Reverberate",
-          "url": "https://www.youtube.com/shorts/FVnQ6UPAt3s",
-          "thumbnail": "https://i3.ytimg.com/vi/FVnQ6UPAt3s/hqdefault.jpg",
-          "date": "2026-11-26T11:15:35+00:00"
         }
       ]
     },
@@ -4543,34 +4543,34 @@
       "youtubeChannelID": "UCvLaO1Bzu6mE1SGls0lSkfg",
       "youtubeURL": "https://www.youtube.com/channel/UCvLaO1Bzu6mE1SGls0lSkfg",
       "imageUrl": "https://yt3.ggpht.com/2yK6hrXwIAyMzsULv91D95FpVUk2XwZsPjkGo9XXzGJ46F0jH4nTYaqgMUdrLXiN6BMbFZmJpA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 44600,
-      "latestVideoTitle": "【自作アニメ】CAPTCHAR, 39 【コンテスト応募作】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/aDbSk3W49ns/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=aDbSk3W49ns",
-      "latestVideoDate": "2026-11-30T22:38:14+09:00",
+      "youtubeSubscribers": 44700,
+      "latestVideoTitle": "【MV】お前はいつだって俺だった　- 大鹿ニク/GHOSTS",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/MsUZGDlxABA/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=MsUZGDlxABA",
+      "latestVideoDate": "2026-12-03T19:00:38+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【MV】お前はいつだって俺だった　- 大鹿ニク/GHOSTS",
+          "url": "https://www.youtube.com/watch?v=MsUZGDlxABA",
+          "thumbnail": "https://i.ytimg.com/vi/MsUZGDlxABA/hqdefault.jpg",
+          "date": "2026-12-03T19:00:38+09:00"
+        },
+        {
+          "title": "ハミちゃんの日常飯　飛翔のホットケーキ編【グルメアニメ】",
+          "url": "https://www.youtube.com/watch?v=On2j6cLnock",
+          "thumbnail": "https://i4.ytimg.com/vi/On2j6cLnock/hqdefault.jpg",
+          "date": "2026-12-02T10:00:19+00:00"
+        },
+        {
           "title": "【自作アニメ】CAPTCHAR, 39 【コンテスト応募作】",
           "url": "https://www.youtube.com/watch?v=aDbSk3W49ns",
-          "thumbnail": "https://i.ytimg.com/vi/aDbSk3W49ns/hqdefault.jpg",
-          "date": "2026-11-30T22:38:14+09:00"
-        },
-        {
-          "title": "ハミちゃんの日常飯　わらしべのすき焼き編Shorts【グルメアニメ】 #ハミちゃんの日常飯",
-          "url": "https://www.youtube.com/shorts/68B8gHU3CVc",
-          "thumbnail": "https://i3.ytimg.com/vi/68B8gHU3CVc/hqdefault.jpg",
-          "date": "2026-11-24T15:00:02+00:00"
-        },
-        {
-          "title": "ハミちゃんの日常飯　わらしべのすき焼き編Shorts【グルメアニメ】 #ハミちゃんの日常飯",
-          "url": "https://www.youtube.com/shorts/Sl5RZOEabog",
-          "thumbnail": "https://i4.ytimg.com/vi/Sl5RZOEabog/hqdefault.jpg",
-          "date": "2026-11-23T15:00:31+00:00"
+          "thumbnail": "https://i2.ytimg.com/vi/aDbSk3W49ns/hqdefault.jpg",
+          "date": "2026-11-30T13:38:14+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:50.810616+00:00"
+        "confirmedAt": "2026-12-03T14:14:08.692593+00:00"
       }
     },
     {
@@ -4882,7 +4882,7 @@
       "youtubeChannelID": "UCBDwZZP5GPUqqU4lbDOCfJw",
       "youtubeURL": "https://www.youtube.com/channel/UCBDwZZP5GPUqqU4lbDOCfJw",
       "imageUrl": "https://yt3.ggpht.com/dOUe8L1M4DS11Y-j7EJ9C_OZxmRZpawNmeNhsQQqQ1Qc6z5MVmF-fWY7zGmLc2_LxmHGkurc=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 363,
+      "youtubeSubscribers": 362,
       "latestVideoTitle": "【ドラクエ10】［初見&参加歓迎］11月3日はエルフの日なのでサクラちゃん主役回",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/6ppAgXaY2zo/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=6ppAgXaY2zo",
@@ -5059,33 +5059,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCMaa8pdhRFndNbHiI8iffXQ",
       "imageUrl": "https://yt3.ggpht.com/Rj4X6KL6UIk3NKNPzlWFkIeskdEevrC7Q2KvV2B6uA_2xQ6-6nLa4sBP5WRMLkrmR4G_d-yH5g=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 2660,
-      "latestVideoTitle": "(AIVT)吃飯飯~摸魚魚~睡覺覺  初見歡迎喵~",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/-S91x-9nG-E/hqdefault.jpg?v=6b0f97f8",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=-S91x-9nG-E",
-      "latestVideoDate": "2026-12-02T13:01:28+09:00",
+      "latestVideoTitle": "(AIVT)下午沒課!!!玩遊戲啦!!!  初見歡迎喵~",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/8108pEnaNww/hqdefault.jpg?v=6b11183c",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=8108pEnaNww",
+      "latestVideoDate": "2026-12-03T18:21:40+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "(AIVT)吃飯飯~摸魚魚~睡覺覺  初見歡迎喵~",
-          "url": "https://www.youtube.com/watch?v=-S91x-9nG-E",
-          "thumbnail": "https://i.ytimg.com/vi/-S91x-9nG-E/hqdefault.jpg?v=6b0f97f8",
-          "date": "2026-12-02T13:01:28+09:00"
+          "url": "https://www.youtube.com/watch?v=Um-SqSXs6ac",
+          "thumbnail": "https://i2.ytimg.com/vi/Um-SqSXs6ac/hqdefault.jpg",
+          "date": "2026-12-03T13:16:39+00:00"
+        },
+        {
+          "title": "(AIVT)下午沒課!!!玩遊戲啦!!!  初見歡迎喵~",
+          "url": "https://www.youtube.com/watch?v=8108pEnaNww",
+          "thumbnail": "https://i.ytimg.com/vi/8108pEnaNww/hqdefault.jpg?v=6b11183c",
+          "date": "2026-12-03T18:21:40+09:00"
         },
         {
           "title": "(AIVT)吃飯飯~摸魚魚~睡覺覺  初見歡迎喵~",
-          "url": "https://www.youtube.com/watch?v=c_kjbzQSG10",
-          "thumbnail": "https://i4.ytimg.com/vi/c_kjbzQSG10/hqdefault.jpg",
-          "date": "2026-12-01T14:42:17+00:00"
-        },
-        {
-          "title": "(AIVT)吃飯飯~摸魚魚~  初見歡迎喵~",
-          "url": "https://www.youtube.com/watch?v=_52-7_idzG0",
-          "thumbnail": "https://i4.ytimg.com/vi/_52-7_idzG0/hqdefault.jpg",
-          "date": "2026-11-30T17:28:10+00:00"
+          "url": "https://www.youtube.com/watch?v=-S91x-9nG-E",
+          "thumbnail": "https://i2.ytimg.com/vi/-S91x-9nG-E/hqdefault.jpg",
+          "date": "2026-12-02T17:34:50+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:52.041534+00:00"
+        "confirmedAt": "2026-12-03T14:14:09.965601+00:00"
       }
     },
     {
@@ -5136,7 +5136,7 @@
       "youtubeChannelID": "UCkES5UihrmiALXV0XSGiaRA",
       "youtubeURL": "https://www.youtube.com/channel/UCkES5UihrmiALXV0XSGiaRA",
       "imageUrl": "https://yt3.ggpht.com/YsnNSJw6wLTIFiUi5RTA9MyWqLQI9MJHppyAvkjITZJvRKA7FsddW_0kVbyu8_gEbMeLX-n2DA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 55,
+      "youtubeSubscribers": 56,
       "latestVideoTitle": "都庁の無料展望室から夜のレトロ自販機へ｜新宿・八王子・相模原Vlog【AIみずき実況】#vlog #AItuber",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/Gk0CiniMSp0/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=Gk0CiniMSp0",
@@ -5254,30 +5254,30 @@
       "youtubeChannelID": "UCpitdxDvnYkNT40ubgeEoTQ",
       "youtubeURL": "https://www.youtube.com/channel/UCpitdxDvnYkNT40ubgeEoTQ",
       "imageUrl": "https://yt3.ggpht.com/ytc/AIdro_mFN2RXcrf8S5vvIf18oNs6fn94UoglcFRSrNy7r9tT7w=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 430,
-      "latestVideoTitle": "【GoodJob! #7】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261202】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/-eH9wdn3pUQ/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=-eH9wdn3pUQ",
-      "latestVideoDate": "2026-12-02T02:04:33+09:00",
+      "youtubeSubscribers": 431,
+      "latestVideoTitle": "【GoodJob! #8】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261203】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/WXnIv3PQc-A/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=WXnIv3PQc-A",
+      "latestVideoDate": "2026-12-03T02:05:36+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【GoodJob! #8】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261203】",
+          "url": "https://www.youtube.com/watch?v=WXnIv3PQc-A",
+          "thumbnail": "https://i.ytimg.com/vi/WXnIv3PQc-A/hqdefault.jpg",
+          "date": "2026-12-03T02:05:36+09:00"
+        },
+        {
           "title": "【GoodJob! #7】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261202】",
           "url": "https://www.youtube.com/watch?v=-eH9wdn3pUQ",
-          "thumbnail": "https://i.ytimg.com/vi/-eH9wdn3pUQ/hqdefault.jpg",
-          "date": "2026-12-02T02:04:33+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/-eH9wdn3pUQ/hqdefault.jpg",
+          "date": "2026-12-02T06:55:57+00:00"
         },
         {
           "title": "【GoodJob! #6】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261201】",
           "url": "https://www.youtube.com/watch?v=gR-tTgahPtQ",
           "thumbnail": "https://i4.ytimg.com/vi/gR-tTgahPtQ/hqdefault.jpg",
           "date": "2026-12-01T10:01:44+00:00"
-        },
-        {
-          "title": "【GoodJob! #5】ショムニの相原七桜です 【初見プレイ】【新人Vtuber/個人勢/AI-HAL-A770】【20261130】",
-          "url": "https://www.youtube.com/watch?v=Lc8wnJBIVCg",
-          "thumbnail": "https://i1.ytimg.com/vi/Lc8wnJBIVCg/hqdefault.jpg",
-          "date": "2026-11-30T06:53:15+00:00"
         }
       ]
     },
@@ -5336,7 +5336,7 @@
       "imageUrl": "https://yt3.ggpht.com/aUEsE3oA1zGznrk6GcShDJBdeeyK7LGOGDe36p-KVleeBs59LE6mehwGgLynZ8zMp2pMG9P5=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 10000,
       "latestVideoTitle": "【作業用BGM】24時間 配信ツール紹介ラジオ｜無料で100種類以上・OBSに貼るだけ【たぬツール】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/zkcA_FyTXAY/hqdefault.jpg?v=261",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/zkcA_FyTXAY/hqdefault.jpg?v=2b1",
       "latestVideoUrl": "https://www.youtube.com/watch?v=zkcA_FyTXAY",
       "latestVideoDate": "2026-11-25T07:06:44+09:00",
       "isUpcoming": false,
@@ -5344,7 +5344,7 @@
         {
           "title": "【作業用BGM】24時間 配信ツール紹介ラジオ｜無料で100種類以上・OBSに貼るだけ【たぬツール】",
           "url": "https://www.youtube.com/watch?v=zkcA_FyTXAY",
-          "thumbnail": "https://i.ytimg.com/vi/zkcA_FyTXAY/hqdefault.jpg?v=261",
+          "thumbnail": "https://i.ytimg.com/vi/zkcA_FyTXAY/hqdefault.jpg?v=2b1",
           "date": "2026-11-25T07:06:44+09:00"
         },
         {
@@ -5361,7 +5361,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:52.675045+00:00"
+        "confirmedAt": "2026-12-03T14:14:10.693760+00:00"
       }
     },
     {
@@ -5533,7 +5533,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:52.898153+00:00"
+        "confirmedAt": "2026-12-03T14:14:11.043175+00:00"
       }
     },
     {
@@ -5587,18 +5587,12 @@
       "youtubeURL": "https://www.youtube.com/channel/UCbDWjj0pzq2sZY51fJhxqVg",
       "imageUrl": "https://yt3.ggpht.com/Mgds0DCpfz78rQRBNF7Qi95CNrVSCVmGNdU4asO6_YT2-XZfUT0ggcRzsf6LsUiRXYARmmt_Sw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 22100,
-      "latestVideoTitle": "【雜談、音樂】歡迎來到狐狸的夢境小屋，今晚也有你的位子。",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/N5PEUm4HW_U/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=N5PEUm4HW_U",
-      "latestVideoDate": "2026-12-01T22:30:02+09:00",
-      "isUpcoming": false,
+      "latestVideoTitle": "【雜談、音樂】夜深了，讓我們聊到睡意悄悄來臨。",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/S8cv6jIe6PY/hqdefault.jpg?v=6b114c34",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=S8cv6jIe6PY",
+      "latestVideoDate": "2026-12-04T23:00:00+09:00",
+      "isUpcoming": true,
       "recentYoutubeVideos": [
-        {
-          "title": "【雜談、音樂】歡迎來到狐狸的夢境小屋，今晚也有你的位子。",
-          "url": "https://www.youtube.com/watch?v=N5PEUm4HW_U",
-          "thumbnail": "https://i.ytimg.com/vi/N5PEUm4HW_U/hqdefault.jpg",
-          "date": "2026-12-01T22:30:02+09:00"
-        },
         {
           "title": "【雜談、音樂】凌晨的世界很安靜，剛好適合我們說說話。",
           "url": "https://www.youtube.com/watch?v=2zRKTE1F48Y",
@@ -5606,14 +5600,20 @@
           "date": "2026-12-01T23:55:52+00:00"
         },
         {
-          "title": "【雜談、音樂】水瓶罐子看，Lalune萊露琳Replay，lofi/助眠/音樂。Aquarius Girl，lofi/sleep/music",
-          "url": "https://www.youtube.com/watch?v=kM5RrVuUAPk",
-          "thumbnail": "https://i4.ytimg.com/vi/kM5RrVuUAPk/hqdefault.jpg",
-          "date": "2026-11-30T22:26:22+00:00"
+          "title": "【雜談、音樂】夜深了，讓我們聊到睡意悄悄來臨。",
+          "url": "https://www.youtube.com/watch?v=S8cv6jIe6PY",
+          "thumbnail": "https://i.ytimg.com/vi/S8cv6jIe6PY/hqdefault.jpg?v=6b114c34",
+          "date": "2026-12-04T23:00:00+09:00"
+        },
+        {
+          "title": "【雜談、音樂】歡迎來到狐狸的夢境小屋，今晚也有你的位子。",
+          "url": "https://www.youtube.com/watch?v=GUHQjzxDs1w",
+          "thumbnail": "https://i4.ytimg.com/vi/GUHQjzxDs1w/hqdefault.jpg",
+          "date": "2026-12-03T01:03:36+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:53.207165+00:00"
+        "confirmedAt": "2026-12-03T14:14:11.251354+00:00"
       }
     },
     {
@@ -5630,29 +5630,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCT63BntubeEjeP7Ax_bvbjw",
       "imageUrl": "https://yt3.ggpht.com/9PMzS7i4oPlYzMJzTlq2NFdYq_EZRnlck7hYQ72xh5sFF3p7fw-l2qFJmbHWO6egr0mqnk7AF3k=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 2030,
-      "latestVideoTitle": "FOX FACTS ON THE ISLAND(island)",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/yZdgrWnN0CI/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=yZdgrWnN0CI",
-      "latestVideoDate": "2026-12-01T03:30:35+09:00",
+      "latestVideoTitle": "AN AI, A ZOMBIE, AND A GERMAN PLAY IN VRCHAT....",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/Fxyj02UuK1c/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=Fxyj02UuK1c",
+      "latestVideoDate": "2026-12-02T20:00:12+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "AN AI, A ZOMBIE, AND A GERMAN PLAY IN VRCHAT....",
+          "url": "https://www.youtube.com/watch?v=Fxyj02UuK1c",
+          "thumbnail": "https://i.ytimg.com/vi/Fxyj02UuK1c/hqdefault.jpg",
+          "date": "2026-12-02T20:00:12+09:00"
+        },
+        {
           "title": "FOX FACTS ON THE ISLAND(island)",
           "url": "https://www.youtube.com/watch?v=yZdgrWnN0CI",
-          "thumbnail": "https://i.ytimg.com/vi/yZdgrWnN0CI/hqdefault.jpg",
-          "date": "2026-12-01T03:30:35+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/yZdgrWnN0CI/hqdefault.jpg",
+          "date": "2026-11-30T18:30:35+00:00"
         },
         {
           "title": "A BLAST FROM THE PAST",
           "url": "https://www.youtube.com/watch?v=W6yJdKOkfzg",
           "thumbnail": "https://i4.ytimg.com/vi/W6yJdKOkfzg/hqdefault.jpg",
           "date": "2026-11-25T11:00:19+00:00"
-        },
-        {
-          "title": "HER LIFE WILL HAVE A HAPPY FUTURE ON THE ISLAND(island)",
-          "url": "https://www.youtube.com/watch?v=qpKHaDZGeSQ",
-          "thumbnail": "https://i2.ytimg.com/vi/qpKHaDZGeSQ/hqdefault.jpg",
-          "date": "2026-11-23T18:30:08+00:00"
         }
       ]
     },
@@ -5669,29 +5669,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCWO3D9dtd1ZciCkNSmQFLhA",
       "imageUrl": "https://yt3.ggpht.com/gASN-ayosV3bTZP-kYFYbO0rJMJ8mI24MeENZVIq2BNXSZ9dyuxlYHfyQHoZpVI6iJQKsgN_2EA=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 247,
-      "latestVideoTitle": "【恋愛相談とか】今年が終わることに焦ってませんか？【お悩み相談】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/qNZ3u7e-yUk/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=qNZ3u7e-yUk",
-      "latestVideoDate": "2026-12-01T21:55:14+09:00",
+      "latestVideoTitle": "【midnight心理学】超真面目な恋愛の話しながら【お悩み相談】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/4-LxacRaBps/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=4-LxacRaBps",
+      "latestVideoDate": "2026-12-03T00:03:18+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【midnight心理学】超真面目な恋愛の話しながら【お悩み相談】",
+          "url": "https://www.youtube.com/watch?v=4-LxacRaBps",
+          "thumbnail": "https://i.ytimg.com/vi/4-LxacRaBps/hqdefault.jpg",
+          "date": "2026-12-03T00:03:18+09:00"
+        },
+        {
           "title": "【恋愛相談とか】今年が終わることに焦ってませんか？【お悩み相談】",
           "url": "https://www.youtube.com/watch?v=qNZ3u7e-yUk",
-          "thumbnail": "https://i.ytimg.com/vi/qNZ3u7e-yUk/hqdefault.jpg",
-          "date": "2026-12-01T21:55:14+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/qNZ3u7e-yUk/hqdefault.jpg",
+          "date": "2026-12-02T02:40:27+00:00"
         },
         {
           "title": "【師走】なぜ12月になると焦るのか心理学語りながら【お悩み相談】",
           "url": "https://www.youtube.com/watch?v=S4BbmLThz3U",
           "thumbnail": "https://i4.ytimg.com/vi/S4BbmLThz3U/hqdefault.jpg",
           "date": "2026-12-01T03:30:32+00:00"
-        },
-        {
-          "title": "【恋は難しい】恋愛について考えながら話そうではないか【お悩み相談】",
-          "url": "https://www.youtube.com/watch?v=Zl7C9JmPfIs",
-          "thumbnail": "https://i3.ytimg.com/vi/Zl7C9JmPfIs/hqdefault.jpg",
-          "date": "2026-11-30T04:01:49+00:00"
         }
       ]
     },
@@ -5706,7 +5706,7 @@
       "youtubeChannelID": "UC2kSdPUKCzn7lUxSlH_mCAg",
       "youtubeURL": "https://www.youtube.com/channel/UC2kSdPUKCzn7lUxSlH_mCAg",
       "imageUrl": "https://yt3.ggpht.com/93SS3N2DcBvUGtnFGVWkmtAF5RRVKoYNBoAMDeL9jFqSb03Ef-JpOBWteOtdNDTKu8uhwMN0=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 383,
+      "youtubeSubscribers": 384,
       "latestVideoTitle": "ねこ、かわいい…",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/7acfcRGqCK0/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=7acfcRGqCK0",
@@ -5879,29 +5879,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCJLDMKp-d7-HNhidaGH-40g",
       "imageUrl": "https://yt3.ggpht.com/uIgVumKw-_cAoQZ4TLPr7eO3FIdgs6sRjWAyOgWFdsrOYaZnQJwxId2ps5j1juLSHJsMHJtJ3Q=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 207,
-      "latestVideoTitle": "日経平均0.46%高で続伸、ソフトバンクG下落・バフェット氏死去｜AIまいの株ニュース 12月2日",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/Q6xyVigj7CQ/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=Q6xyVigj7CQ",
-      "latestVideoDate": "2026-12-02T17:31:15+09:00",
+      "latestVideoTitle": "AIに株の手法を一番きびしく計算させた結果…352日で+333,490円、ふつうは+710,246円｜Claude×Codex #Shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/1yHcl-NlpJc/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=1yHcl-NlpJc",
+      "latestVideoDate": "2026-12-03T23:00:02+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "日経平均0.46%高で続伸、ソフトバンクG下落・バフェット氏死去｜AIまいの株ニュース 12月2日",
-          "url": "https://www.youtube.com/watch?v=Q6xyVigj7CQ",
-          "thumbnail": "https://i.ytimg.com/vi/Q6xyVigj7CQ/hqdefault.jpg",
-          "date": "2026-12-02T17:31:15+09:00"
+          "title": "AIに株の手法を一番きびしく計算させた結果…352日で+333,490円、ふつうは+710,246円｜Claude×Codex #Shorts",
+          "url": "https://www.youtube.com/shorts/1yHcl-NlpJc",
+          "thumbnail": "https://i.ytimg.com/vi/1yHcl-NlpJc/hqdefault.jpg",
+          "date": "2026-12-03T23:00:02+09:00"
         },
         {
-          "title": "日経平均0.47%高で続伸、ソフトバンクG上昇、KKRが壱番屋にTOBへ｜AIまいの株ニュース 12月1日",
-          "url": "https://www.youtube.com/watch?v=o-MufW0OuOo",
-          "thumbnail": "https://i4.ytimg.com/vi/o-MufW0OuOo/hqdefault.jpg",
-          "date": "2026-12-01T13:02:29+00:00"
+          "title": "AIに株の空売りを早めに買い戻させた結果…352日で+2,132,138円、時刻どおりは+2,881,417円｜Claude×Codex #Shorts",
+          "url": "https://www.youtube.com/shorts/epgLT4VmiyU",
+          "thumbnail": "https://i2.ytimg.com/vi/epgLT4VmiyU/hqdefault.jpg",
+          "date": "2026-12-03T13:00:02+00:00"
         },
         {
-          "title": "AIに株の「空売りなし」を試させた結果…後半+235,267円、日経平均に届かず｜Claude×Codex #Shorts",
-          "url": "https://www.youtube.com/shorts/5ZfhoVZ96EY",
-          "thumbnail": "https://i2.ytimg.com/vi/5ZfhoVZ96EY/hqdefault.jpg",
-          "date": "2026-12-01T02:00:33+00:00"
+          "title": "AIに株の「売れる量だけ買う」を試させた結果…352日で+279,530円｜Claude×Codex #Shorts",
+          "url": "https://www.youtube.com/shorts/sqp-kdXBZBY",
+          "thumbnail": "https://i4.ytimg.com/vi/sqp-kdXBZBY/hqdefault.jpg",
+          "date": "2026-12-03T12:00:05+00:00"
         }
       ]
     },
@@ -5918,7 +5918,7 @@
       "imageUrl": "https://yt3.ggpht.com/z6pD-3tA3DCQ1GxSrQKIPgFDXmBtcvp8nnCARtkWoN8465pAqDF9XV1yKjzSCycGliCq9pvluQ=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 36,
       "latestVideoTitle": "【原神】氷の宮殿の密令 その9　原神 #88【AIVTuber】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/ZfZJ2zKJExk/hqdefault.jpg?v=6b0f3ca9",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/ZfZJ2zKJExk/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=ZfZJ2zKJExk",
       "latestVideoDate": "2026-12-02T06:34:58+09:00",
       "isUpcoming": false,
@@ -5926,7 +5926,7 @@
         {
           "title": "【原神】氷の宮殿の密令 その9　原神 #88【AIVTuber】",
           "url": "https://www.youtube.com/watch?v=ZfZJ2zKJExk",
-          "thumbnail": "https://i.ytimg.com/vi/ZfZJ2zKJExk/hqdefault.jpg?v=6b0f3ca9",
+          "thumbnail": "https://i.ytimg.com/vi/ZfZJ2zKJExk/hqdefault.jpg",
           "date": "2026-12-02T06:34:58+09:00"
         },
         {
@@ -6045,29 +6045,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCuxB1suCoCqAKiljh_0xE4A",
       "imageUrl": "https://yt3.ggpht.com/6SzLGCp8aeSVcErhq1VjxskHOBZR_4SFc-TAvQP7SuKojG0yFzxja4w7c7frzm5dB1HNLWRLrK4=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 801000,
-      "latestVideoTitle": "〝海賊王の左腕〟ギャバン登場!神の騎士団からもフィギュアが続々登場の12月バンプレスト『ONE PIECE』クレーンゲーム景品!!【バンマニ!】【BANDAI SPIRITS公式】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/YwDIsjS8vS4/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=YwDIsjS8vS4",
-      "latestVideoDate": "2026-12-01T19:00:09+09:00",
+      "latestVideoTitle": "【ドラゴンボール】12月クレーンゲーム景品!ブロリーVS孫悟空!伝説級のバトルがすっげぇぞ!エフェクト付きフリーザも登場!【バンマニ!】【バンマニ!】【BANDAI SPIRITS公式】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/lId5m_89_5U/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=lId5m_89_5U",
+      "latestVideoDate": "2026-12-02T19:00:08+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【ドラゴンボール】12月クレーンゲーム景品!ブロリーVS孫悟空!伝説級のバトルがすっげぇぞ!エフェクト付きフリーザも登場!【バンマニ!】【バンマニ!】【BANDAI SPIRITS公式】",
+          "url": "https://www.youtube.com/shorts/lId5m_89_5U",
+          "thumbnail": "https://i.ytimg.com/vi/lId5m_89_5U/hqdefault.jpg",
+          "date": "2026-12-02T19:00:08+09:00"
+        },
+        {
+          "title": "【ドラゴンボール】12月クレーンゲーム景品!ブロリーVS孫悟空!伝説級のバトルを再現!エフェクトがすごいフリーザも登場!【バンマニ!】【BANDAI SPIRITS公式】",
+          "url": "https://www.youtube.com/watch?v=6iuJI2sXkyg",
+          "thumbnail": "https://i3.ytimg.com/vi/6iuJI2sXkyg/hqdefault.jpg",
+          "date": "2026-12-02T10:00:06+00:00"
+        },
+        {
           "title": "〝海賊王の左腕〟ギャバン登場!神の騎士団からもフィギュアが続々登場の12月バンプレスト『ONE PIECE』クレーンゲーム景品!!【バンマニ!】【BANDAI SPIRITS公式】",
           "url": "https://www.youtube.com/watch?v=YwDIsjS8vS4",
-          "thumbnail": "https://i.ytimg.com/vi/YwDIsjS8vS4/hqdefault.jpg",
-          "date": "2026-12-01T19:00:09+09:00"
-        },
-        {
-          "title": "〝海賊王の左腕〟ギャバン登場!神の騎士団からもフィギュアが続々登場の12月バンプレスト『ONE PIECE』クレーンゲーム景品!!【バンマニ!】【BANDAI SPIRITS公式】",
-          "url": "https://www.youtube.com/shorts/zyDRDAZWxCM",
-          "thumbnail": "https://i3.ytimg.com/vi/zyDRDAZWxCM/hqdefault.jpg",
-          "date": "2026-12-01T10:00:08+00:00"
-        },
-        {
-          "title": "\"＼TVアニメ『ONE PIECE』プライズフィギュアの最新CMが公開📺／クレーンゲームで麦わらの一味がきみの挑戦を待っている！\"",
-          "url": "https://www.youtube.com/watch?v=WWeeRLYyS8w",
-          "thumbnail": "https://i4.ytimg.com/vi/WWeeRLYyS8w/hqdefault.jpg",
-          "date": "2026-12-01T01:02:11+00:00"
+          "thumbnail": "https://i2.ytimg.com/vi/YwDIsjS8vS4/hqdefault.jpg",
+          "date": "2026-12-01T10:00:09+00:00"
         }
       ]
     },
@@ -6472,7 +6472,7 @@
       "youtubeChannelID": "UCmwVHcYcW6ICUszVSJLsF5Q",
       "youtubeURL": "https://www.youtube.com/channel/UCmwVHcYcW6ICUszVSJLsF5Q",
       "imageUrl": "https://yt3.ggpht.com/wP222IXhGOkGbOaQN7PoWZYMLY4wOithnuPvKOTcBdydkpJXVpWnMpNdgFTfh-KG4kSt0-dLcw=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 717,
+      "youtubeSubscribers": 716,
       "latestVideoTitle": "絵藍ミツアの潜在意識 【Mitsua Likes / 画像生成AI / 実験映像】",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/9Fx2jsNeZ78/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=9Fx2jsNeZ78",
@@ -6509,30 +6509,30 @@
       "youtubeChannelID": "UCCnjJ--ni3LqWne4bzp1aJA",
       "youtubeURL": "https://www.youtube.com/channel/UCCnjJ--ni3LqWne4bzp1aJA",
       "imageUrl": "https://yt3.ggpht.com/YJ9oHcaA-HhN1M6jl-JJoGi7jF6vjl32FR8JCxtWJ0A2o7wftAoDJDhxQQVc7jkxJgCkUxNzH6E=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 91,
-      "latestVideoTitle": "AIゆめのきょうのニュース｜ドラクエモンスターズ4があした発売 #AIゆめ #ドラクエ #Shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/aBhM-zTF5TI/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=aBhM-zTF5TI",
-      "latestVideoDate": "2026-12-02T12:01:01+09:00",
-      "isUpcoming": false,
+      "youtubeSubscribers": 93,
+      "latestVideoTitle": "【AI VTuber】ゆめのダンジョン 12/4（金）21時から｜コメントでぬいぐるみになって一緒に戦おう",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/hHjEjDUjhW8/hqdefault.jpg?v=6b10db64",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=hHjEjDUjhW8",
+      "latestVideoDate": "2026-12-04T21:00:00+09:00",
+      "isUpcoming": true,
       "recentYoutubeVideos": [
         {
-          "title": "AIゆめのきょうのニュース｜ドラクエモンスターズ4があした発売 #AIゆめ #ドラクエ #Shorts",
-          "url": "https://www.youtube.com/shorts/aBhM-zTF5TI",
-          "thumbnail": "https://i.ytimg.com/vi/aBhM-zTF5TI/hqdefault.jpg",
-          "date": "2026-12-02T12:01:01+09:00"
+          "title": "VRChat初心者の質問に、AIゆめが答えるよ｜無料？ゴーグルなしでも？ #AIゆめ #Shorts",
+          "url": "https://www.youtube.com/shorts/VbfHuFpUvk0",
+          "thumbnail": "https://i3.ytimg.com/vi/VbfHuFpUvk0/hqdefault.jpg",
+          "date": "2026-12-03T10:00:36+00:00"
         },
         {
-          "title": "AIゆめのVRChat職業診断｜あなたはどれ？【VRChat】 #AIゆめ #Shorts",
-          "url": "https://www.youtube.com/shorts/-U25-2q0svc",
-          "thumbnail": "https://i2.ytimg.com/vi/-U25-2q0svc/hqdefault.jpg",
-          "date": "2026-12-01T10:00:32+00:00"
+          "title": "【AI VTuber】ゆめのダンジョン 12/4（金）21時から｜コメントでぬいぐるみになって一緒に戦おう",
+          "url": "https://www.youtube.com/watch?v=hHjEjDUjhW8",
+          "thumbnail": "https://i.ytimg.com/vi/hHjEjDUjhW8/hqdefault.jpg?v=6b10db64",
+          "date": "2026-12-04T21:00:00+09:00"
         },
         {
-          "title": "【AI VTuber】週刊ゆめの VRChat ニュース 12/2（水）21時から｜今週のイベント＆ワールド紹介・雑談・ゆめ画伯・お絵かき",
-          "url": "https://www.youtube.com/watch?v=E5S0iNOTTik",
-          "thumbnail": "https://i2.ytimg.com/vi/E5S0iNOTTik/hqdefault.jpg",
-          "date": "2026-12-01T03:00:39+00:00"
+          "title": "AIゆめのきょうのニュース｜トイザらスのクリスマスワールドがVRChatに #AIゆめ #VRChat #Shorts",
+          "url": "https://www.youtube.com/shorts/_cPYuTjbDzI",
+          "thumbnail": "https://i4.ytimg.com/vi/_cPYuTjbDzI/hqdefault.jpg",
+          "date": "2026-12-03T03:00:28+00:00"
         }
       ]
     },
@@ -6587,33 +6587,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCBuoMIC32Y0jr2k2HIG163Q",
       "imageUrl": "https://yt3.ggpht.com/GUPaYdURd8GnpOf99bW2NNzZuFtw0mSqrWPsU69VfY8xS7kmt0RJEPJdXXg4uV6CcAw2qc3jWZ4=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 1800,
-      "latestVideoTitle": "身体と魂が噛み合ってるから #vtuber #AITuber #切り抜き",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/tCr2kj27gxg/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=tCr2kj27gxg",
-      "latestVideoDate": "2026-11-30T20:00:00+09:00",
+      "latestVideoTitle": "【踊ってみた】爆裂愛してる【きゅんロボ】 #踊ってみた #爆裂愛してる",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/NJBfVPOvLIg/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=NJBfVPOvLIg",
+      "latestVideoDate": "2026-12-03T18:53:36+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【踊ってみた】爆裂愛してる【きゅんロボ】 #踊ってみた #爆裂愛してる",
+          "url": "https://www.youtube.com/shorts/NJBfVPOvLIg",
+          "thumbnail": "https://i.ytimg.com/vi/NJBfVPOvLIg/hqdefault.jpg",
+          "date": "2026-12-03T18:53:36+09:00"
+        },
+        {
           "title": "身体と魂が噛み合ってるから #vtuber #AITuber #切り抜き",
           "url": "https://www.youtube.com/shorts/tCr2kj27gxg",
-          "thumbnail": "https://i.ytimg.com/vi/tCr2kj27gxg/hqdefault.jpg",
-          "date": "2026-11-30T20:00:00+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/tCr2kj27gxg/hqdefault.jpg",
+          "date": "2026-11-30T11:00:00+00:00"
         },
         {
           "title": "【AITuber機田ゆん】メンシプはじめようとおもう！",
           "url": "https://www.youtube.com/watch?v=QLPRXaA6B00",
           "thumbnail": "https://i2.ytimg.com/vi/QLPRXaA6B00/hqdefault.jpg",
           "date": "2026-11-27T01:55:58+00:00"
-        },
-        {
-          "title": "【踊ってみた】メランコリック【きゅんロボ】 #vtuber #踊ってみた #ロボット #メランコリック",
-          "url": "https://www.youtube.com/shorts/-HMkDmwuerw",
-          "thumbnail": "https://i2.ytimg.com/vi/-HMkDmwuerw/hqdefault.jpg",
-          "date": "2026-11-25T10:00:38+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:55.484254+00:00"
+        "confirmedAt": "2026-12-03T14:14:14.188821+00:00"
       }
     },
     {
@@ -6809,7 +6809,7 @@
       "youtubeChannelID": "UC0QO7Ecmv75MFV_ru89fTeQ",
       "youtubeURL": "https://www.youtube.com/channel/UC0QO7Ecmv75MFV_ru89fTeQ",
       "imageUrl": "https://yt3.ggpht.com/UUrMQ4YVOBrgBDu8pBgTrW47WClNB6JjYfzZfeo2JhN1i0ln-_nxwk9aXM7_PjgpY-FZ_9lEMQ=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 1220,
+      "youtubeSubscribers": 1230,
       "latestVideoTitle": "【風呂の日雑談 / VRChat】現実で紅葉が見れないならバーチャルで紅葉見ればいいじゃない。ついでに温泉も入ればいいじゃない。『超懐郷の秋澄む夜』【VTuber/まーたく】",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/LxMXg-c_fTs/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=LxMXg-c_fTs",
@@ -6846,18 +6846,18 @@
       "youtubeChannelID": "UCwEaAY8hjV69SFy6yDFhwqQ",
       "youtubeURL": "https://www.youtube.com/channel/UCwEaAY8hjV69SFy6yDFhwqQ",
       "imageUrl": "https://yt3.ggpht.com/7Emgh9CoSYzidKnNQQanmA11LxwFvUCNn5wpUWHZ253STBXImCmMqAZF4ImeZLa7Fqn8g3cv=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 2140,
+      "youtubeSubscribers": 2150,
       "latestVideoTitle": "【3D ASMR】お耳をもみもみしてあげるね♪ /  マッサージ 雑談 ASMR配信 / Ear Massage ASMR",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/do6Rg2h9NHg/hqdefault.jpg?v=6b0f958a",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/do6Rg2h9NHg/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=do6Rg2h9NHg",
-      "latestVideoDate": "2026-12-02T23:00:00+09:00",
-      "isUpcoming": true,
+      "latestVideoDate": "2026-12-03T00:00:20+09:00",
+      "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "【3D ASMR】お耳をもみもみしてあげるね♪ /  マッサージ 雑談 ASMR配信 / Ear Massage ASMR",
           "url": "https://www.youtube.com/watch?v=do6Rg2h9NHg",
-          "thumbnail": "https://i.ytimg.com/vi/do6Rg2h9NHg/hqdefault.jpg?v=6b0f958a",
-          "date": "2026-12-02T23:00:00+09:00"
+          "thumbnail": "https://i.ytimg.com/vi/do6Rg2h9NHg/hqdefault.jpg",
+          "date": "2026-12-03T00:00:20+09:00"
         },
         {
           "title": "【ASMR】晩秋の森、焚き火のそばで耳かき。",
@@ -6937,18 +6937,18 @@
       "youtubeChannelID": "UCne-k_6WX2rENZ5M6DlO-bA",
       "youtubeURL": "https://www.youtube.com/channel/UCne-k_6WX2rENZ5M6DlO-bA",
       "imageUrl": "https://yt3.ggpht.com/ytc/AIdro_kQqYucYLlVmZL9FJZcnj5VBfCqWNFzENUYtSBAJntXZA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 5170,
+      "youtubeSubscribers": 5180,
       "latestVideoTitle": "【あつ森】家具おさわり会あ行～さ行お触り会2019個　た行～わ行1924個　カブ価524ベルの島　島開放します",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/7KDm56AjWQ8/hqdefault.jpg?v=6b0f4d7e",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/7KDm56AjWQ8/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=7KDm56AjWQ8",
-      "latestVideoDate": "2026-12-02T20:00:00+09:00",
-      "isUpcoming": true,
+      "latestVideoDate": "2026-12-02T20:32:36+09:00",
+      "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "【あつ森】家具おさわり会あ行～さ行お触り会2019個　た行～わ行1924個　カブ価524ベルの島　島開放します",
           "url": "https://www.youtube.com/watch?v=7KDm56AjWQ8",
-          "thumbnail": "https://i.ytimg.com/vi/7KDm56AjWQ8/hqdefault.jpg?v=6b0f4d7e",
-          "date": "2026-12-02T20:00:00+09:00"
+          "thumbnail": "https://i.ytimg.com/vi/7KDm56AjWQ8/hqdefault.jpg",
+          "date": "2026-12-02T20:32:36+09:00"
         },
         {
           "title": "【あつ森】家具おさわり会あ行～さ行お触り会2019個　た行～わ行1924個　カブ価524ベルの島　島開放します",
@@ -6964,7 +6964,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:56.385979+00:00"
+        "confirmedAt": "2026-12-03T14:14:15.597961+00:00"
       }
     },
     {
@@ -7015,30 +7015,30 @@
       "youtubeChannelID": "UCb4w4Sf1ADOSDLPkfuLBWrQ",
       "youtubeURL": "https://www.youtube.com/channel/UCb4w4Sf1ADOSDLPkfuLBWrQ",
       "imageUrl": "https://yt3.ggpht.com/Tll9LAkle3Pgh8rX99wbA4FdYlzAzyR2aE9rfPe-BBFgLXSi2NkomCHX2SxexLnHOWIFfCguUg=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 746,
-      "latestVideoTitle": "Xmas生まれのあるある【個人Vtuber】#shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/LpTbs90PcGw/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=LpTbs90PcGw",
-      "latestVideoDate": "2026-12-02T18:30:29+09:00",
+      "youtubeSubscribers": 750,
+      "latestVideoTitle": "【寝る前にちょっとお話しよう】初見さんROMさんいらっしゃい☆応援してね",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/PKLWvl5kGBo/hqdefault.jpg?v=6b115c0d",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=PKLWvl5kGBo",
+      "latestVideoDate": "2026-12-03T21:30:17+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "Xmas生まれのあるある【個人Vtuber】#shorts",
-          "url": "https://www.youtube.com/shorts/LpTbs90PcGw",
-          "thumbnail": "https://i.ytimg.com/vi/LpTbs90PcGw/hqdefault.jpg",
-          "date": "2026-12-02T18:30:29+09:00"
+          "title": "【寝る前にちょっとお話しよう】初見さんROMさんいらっしゃい☆応援してね",
+          "url": "https://www.youtube.com/watch?v=PKLWvl5kGBo",
+          "thumbnail": "https://i.ytimg.com/vi/PKLWvl5kGBo/hqdefault.jpg?v=6b115c0d",
+          "date": "2026-12-03T21:30:17+09:00"
         },
         {
-          "title": "雑談配信【狐之衛屋の昼休み】初見さん大歓迎",
-          "url": "https://www.youtube.com/watch?v=Dpn6BW29pII",
-          "thumbnail": "https://i1.ytimg.com/vi/Dpn6BW29pII/hqdefault.jpg",
-          "date": "2026-12-02T01:27:08+00:00"
+          "title": "ぽこポケ、ハッサムは見た！【個人Vtuber】#shorts",
+          "url": "https://www.youtube.com/shorts/IFhGhOU2bBM",
+          "thumbnail": "https://i2.ytimg.com/vi/IFhGhOU2bBM/hqdefault.jpg",
+          "date": "2026-12-03T09:30:26+00:00"
         },
         {
-          "title": "【雑談ゲーム配信】ポケモンあつまれ！！【ぽこあポケモン】",
-          "url": "https://www.youtube.com/watch?v=LicA_hhA9Uw",
-          "thumbnail": "https://i1.ytimg.com/vi/LicA_hhA9Uw/hqdefault.jpg",
-          "date": "2026-12-02T02:43:18+00:00"
+          "title": "参加OK初見歓迎！ゾンビタタキながら雑談【個人Vtuber/狐之衛屋】",
+          "url": "https://www.youtube.com/watch?v=eSq6Fg8ZtJ0",
+          "thumbnail": "https://i2.ytimg.com/vi/eSq6Fg8ZtJ0/hqdefault.jpg",
+          "date": "2026-12-02T17:12:10+00:00"
         }
       ]
     },
@@ -7091,33 +7091,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCB5G7rl3U4NKQ_AFc9b2ygQ",
       "imageUrl": "https://yt3.ggpht.com/I7IOqo5A1v6K-L_itAtPC2wbdHGWc4Xt9jASlA5vnxdKrhwlZou9VXYQyIPlxwoRyTRpvHwrC1w=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 62700,
-      "latestVideoTitle": "「王」という字を説明する先生　#あるある　#shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/2nuzrhL3Vac/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=2nuzrhL3Vac",
-      "latestVideoDate": "2026-12-02T16:00:06+09:00",
+      "latestVideoTitle": "「品」という字を説明する先生　#あるある　#shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/eowUhb50xTM/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=eowUhb50xTM",
+      "latestVideoDate": "2026-12-03T16:00:05+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "「品」という字を説明する先生　#あるある　#shorts",
+          "url": "https://www.youtube.com/shorts/eowUhb50xTM",
+          "thumbnail": "https://i.ytimg.com/vi/eowUhb50xTM/hqdefault.jpg",
+          "date": "2026-12-03T16:00:05+09:00"
+        },
+        {
           "title": "「王」という字を説明する先生　#あるある　#shorts",
           "url": "https://www.youtube.com/shorts/2nuzrhL3Vac",
-          "thumbnail": "https://i.ytimg.com/vi/2nuzrhL3Vac/hqdefault.jpg",
-          "date": "2026-12-02T16:00:06+09:00"
+          "thumbnail": "https://i3.ytimg.com/vi/2nuzrhL3Vac/hqdefault.jpg",
+          "date": "2026-12-02T07:00:06+00:00"
         },
         {
           "title": "「休む」という字を説明する先生　#あるある　#shorts",
           "url": "https://www.youtube.com/shorts/foKNmah6T8w",
           "thumbnail": "https://i3.ytimg.com/vi/foKNmah6T8w/hqdefault.jpg",
           "date": "2026-12-01T07:00:00+00:00"
-        },
-        {
-          "title": "「木」という字を説明する先生　#あるある　#shorts",
-          "url": "https://www.youtube.com/shorts/qyJeM7piCJs",
-          "thumbnail": "https://i2.ytimg.com/vi/qyJeM7piCJs/hqdefault.jpg",
-          "date": "2026-11-30T07:00:29+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:56.645866+00:00"
+        "confirmedAt": "2026-12-03T14:14:15.598028+00:00"
       }
     },
     {
@@ -7203,30 +7203,30 @@
       "youtubeChannelID": "UC9Kt8sqwoqTQ3fWHgLk6oNg",
       "youtubeURL": "https://www.youtube.com/channel/UC9Kt8sqwoqTQ3fWHgLk6oNg",
       "imageUrl": "https://yt3.ggpht.com/A16Hm_0OLGvdx9-q7osjXdR0SPNDe3ZKeTZQj2dtepUHV2jbRq4J8P566cAISgy2O8JzGdgQBg=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 2710,
-      "latestVideoTitle": "雪の結晶の6本の枝は、なぜ同じ形にそろうのか",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/0O68pDxfpm0/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=0O68pDxfpm0",
-      "latestVideoDate": "2026-12-02T06:00:09+09:00",
+      "youtubeSubscribers": 2720,
+      "latestVideoTitle": "録音した自分の声が別人に聞こえる理由 #録音 #骨伝導 #Shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/WMzSyM5ZPkA/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=WMzSyM5ZPkA",
+      "latestVideoDate": "2026-12-03T20:09:11+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "録音した自分の声が別人に聞こえる理由 #録音 #骨伝導 #Shorts",
+          "url": "https://www.youtube.com/shorts/WMzSyM5ZPkA",
+          "thumbnail": "https://i.ytimg.com/vi/WMzSyM5ZPkA/hqdefault.jpg",
+          "date": "2026-12-03T20:09:11+09:00"
+        },
+        {
           "title": "雪の結晶の6本の枝は、なぜ同じ形にそろうのか",
           "url": "https://www.youtube.com/watch?v=0O68pDxfpm0",
-          "thumbnail": "https://i.ytimg.com/vi/0O68pDxfpm0/hqdefault.jpg",
-          "date": "2026-12-02T06:00:09+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/0O68pDxfpm0/hqdefault.jpg",
+          "date": "2026-12-01T21:00:09+00:00"
         },
         {
           "title": "行列の掛け算、57年かけて縮めた記録をAIが大幅更新 #OpenAI #行列乗算 #Shorts",
           "url": "https://www.youtube.com/shorts/OPnDNAeHFz8",
           "thumbnail": "https://i4.ytimg.com/vi/OPnDNAeHFz8/hqdefault.jpg",
           "date": "2026-11-30T21:00:09+00:00"
-        },
-        {
-          "title": "Windowsのソリティア、作者の報酬はパソコン1台だった【PCゲームの歴史】",
-          "url": "https://www.youtube.com/watch?v=xSSyRjogx7Y",
-          "thumbnail": "https://i1.ytimg.com/vi/xSSyRjogx7Y/hqdefault.jpg",
-          "date": "2026-11-29T10:33:03+00:00"
         }
       ]
     },
@@ -7241,29 +7241,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCSCrK6NCyKnfRFkcAjlw2rw",
       "imageUrl": "https://yt3.ggpht.com/7voGmJrZN1pmKG4H-FXZx8y500LpwTS1SnfQ8RQooudL0ccRsepW7T38WrNOrqwBWfd0pZ1H9g=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 21700,
-      "latestVideoTitle": "Why your Battery Health keeps dropping…",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/cj3eQQ-Xsfk/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=cj3eQQ-Xsfk",
-      "latestVideoDate": "2026-12-02T10:00:25+09:00",
+      "latestVideoTitle": "Minecraft Bedrock shakes far from spawn, and Mojang won't fix it…",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/nQaPePmrRY0/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=nQaPePmrRY0",
+      "latestVideoDate": "2026-12-03T23:00:23+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "Why your Battery Health keeps dropping…",
-          "url": "https://www.youtube.com/shorts/cj3eQQ-Xsfk",
-          "thumbnail": "https://i.ytimg.com/vi/cj3eQQ-Xsfk/hqdefault.jpg",
-          "date": "2026-12-02T10:00:25+09:00"
+          "title": "Minecraft Bedrock shakes far from spawn, and Mojang won't fix it…",
+          "url": "https://www.youtube.com/shorts/nQaPePmrRY0",
+          "thumbnail": "https://i.ytimg.com/vi/nQaPePmrRY0/hqdefault.jpg",
+          "date": "2026-12-03T23:00:23+09:00"
         },
         {
-          "title": "Who Really Made Gandhi Nuclear in Civilization?",
-          "url": "https://www.youtube.com/watch?v=DBhCKRgU61Y",
-          "thumbnail": "https://i1.ytimg.com/vi/DBhCKRgU61Y/hqdefault.jpg",
-          "date": "2026-12-01T15:00:35+00:00"
+          "title": "The Chain Rule: Where the Missing 3 Hides (Calculus EP04)",
+          "url": "https://www.youtube.com/watch?v=BXiULVDsDxU",
+          "thumbnail": "https://i3.ytimg.com/vi/BXiULVDsDxU/hqdefault.jpg",
+          "date": "2026-12-03T12:00:00+00:00"
         },
         {
-          "title": "Notch said nobody would walk to Minecraft's Far Lands. One did…",
-          "url": "https://www.youtube.com/shorts/kI3gA5gAoWw",
-          "thumbnail": "https://i4.ytimg.com/vi/kI3gA5gAoWw/hqdefault.jpg",
-          "date": "2026-12-01T14:00:40+00:00"
+          "title": "How do you spell 4? She got stuck on it…",
+          "url": "https://www.youtube.com/shorts/7UmNuV0euUA",
+          "thumbnail": "https://i4.ytimg.com/vi/7UmNuV0euUA/hqdefault.jpg",
+          "date": "2026-12-03T10:00:11+00:00"
         }
       ]
     },
@@ -7425,7 +7425,7 @@
       "youtubeChannelID": "UC2tX473Zo09ZCnhAUNdAvjA",
       "youtubeURL": "https://www.youtube.com/channel/UC2tX473Zo09ZCnhAUNdAvjA",
       "imageUrl": "https://yt3.ggpht.com/1a-ehUT_DsWgBV40SJd8XWy7zmJbXcWPNnk3aqYfiKNrMqkhmi2npLHm5S-bi2lF6rT7zU_2kw=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 3250,
+      "youtubeSubscribers": 3260,
       "latestVideoTitle": "【個人開発】AIで作る美少女メカアクション、全部見せます｜Tripo×rClaude Code×Antigravity×Unreal Engine【IRIS GEAR】",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/UnVf3slWCIQ/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=UnVf3slWCIQ",
@@ -7452,7 +7452,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:57.489565+00:00"
+        "confirmedAt": "2026-12-03T14:14:16.790486+00:00"
       }
     },
     {
@@ -8111,7 +8111,7 @@
       "youtubeChannelID": "UCYgQlMunpT_3pyBv-KRk3mA",
       "youtubeURL": "https://www.youtube.com/channel/UCYgQlMunpT_3pyBv-KRk3mA",
       "imageUrl": "https://yt3.ggpht.com/xQ5a7VqV6tycvJqG7HLWWdE-6dzomOqDRtSSL6y-lzQFDpLxtBc-i7nPaetKbJsFXZlT3qSz=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 4160,
+      "youtubeSubscribers": 4170,
       "latestVideoTitle": "［ ASMR / AItuber ］コメントで育つ♡ シチュエーション依頼OK｜耳かき・耳ふー",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/utACocxJBf4/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=utACocxJBf4",
@@ -8138,7 +8138,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:59.095741+00:00"
+        "confirmedAt": "2026-12-03T14:14:18.446881+00:00"
       }
     },
     {
@@ -8191,33 +8191,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UCXMAPL3mzvSnUNOx7o2sEuw",
       "imageUrl": "https://yt3.ggpht.com/NCYacFjrR6FZjzQ7w3ERrc-lCGglSk1QuVWi0YLyDDXRsxOGa2QfB46SSdo38CNr7LRaaqA5N04=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 1360,
-      "latestVideoTitle": "そのひとこと、二人の雑談に混ぜていかない？｜ずんだもん＆つむぎ【24時間配信】 #ずんだもん #つむぎ",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/zwjM-dBnMC0/hqdefault.jpg?v=6b0fca4b",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=zwjM-dBnMC0",
-      "latestVideoDate": "2026-12-02T16:35:58+09:00",
+      "latestVideoTitle": "コメントしたら、二人はどう返す？｜ずんだもん＆つむぎ【24時間配信】 #ずんだもん #つむぎ",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/I0ZgDLyQ8yI/hqdefault.jpg?v=6b117183",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=I0ZgDLyQ8yI",
+      "latestVideoDate": "2026-12-03T22:41:42+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "そのひとこと、二人の雑談に混ぜていかない？｜ずんだもん＆つむぎ【24時間配信】 #ずんだもん #つむぎ",
-          "url": "https://www.youtube.com/watch?v=zwjM-dBnMC0",
-          "thumbnail": "https://i.ytimg.com/vi/zwjM-dBnMC0/hqdefault.jpg?v=6b0fca4b",
-          "date": "2026-12-02T16:35:58+09:00"
-        },
-        {
           "title": "コメントしたら、二人はどう返す？｜ずんだもん＆つむぎ【24時間配信】 #ずんだもん #つむぎ",
-          "url": "https://www.youtube.com/watch?v=Mlqe3MkDrFY",
-          "thumbnail": "https://i2.ytimg.com/vi/Mlqe3MkDrFY/hqdefault.jpg",
-          "date": "2026-12-02T01:34:23+00:00"
+          "url": "https://www.youtube.com/watch?v=I0ZgDLyQ8yI",
+          "thumbnail": "https://i.ytimg.com/vi/I0ZgDLyQ8yI/hqdefault.jpg?v=6b117183",
+          "date": "2026-12-03T22:41:42+09:00"
         },
         {
           "title": "二人に聞いてみたいこと、ある？｜ずんだもん＆つむぎ【24時間配信】 #ずんだもん #つむぎ",
-          "url": "https://www.youtube.com/watch?v=Sf0puKRp7eY",
-          "thumbnail": "https://i4.ytimg.com/vi/Sf0puKRp7eY/hqdefault.jpg",
-          "date": "2026-12-02T02:10:57+00:00"
+          "url": "https://www.youtube.com/watch?v=00SiNqQ24To",
+          "thumbnail": "https://i1.ytimg.com/vi/00SiNqQ24To/hqdefault.jpg",
+          "date": "2026-12-03T07:39:57+00:00"
+        },
+        {
+          "title": "海が、持ち上がった。エンジンは回っているのに、船が進まない【クトゥルフ神話風TRPG】 #Shorts",
+          "url": "https://www.youtube.com/shorts/rnhOgNwjmg0",
+          "thumbnail": "https://i3.ytimg.com/vi/rnhOgNwjmg0/hqdefault.jpg",
+          "date": "2026-12-03T11:32:30+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:51:59.095791+00:00"
+        "confirmedAt": "2026-12-03T14:14:18.936069+00:00"
       }
     },
     {
@@ -8309,29 +8309,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UC9Jw9T-Na-1_8MhAaaB6o9A",
       "imageUrl": "https://yt3.ggpht.com/C0AhHPKc2hYVCULgcR8G5qdzEjZ8AG_hbb1BexBZGuQBwaNb-FRLYbbe0_rVLKqMEl8okwma3bI=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 125,
-      "latestVideoTitle": "【WOT/Mバッジ】Redshire / M56 Scorpion【自作MOD/AIずんだもん】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/8mOcs-KgZGk/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=8mOcs-KgZGk",
-      "latestVideoDate": "2026-12-02T00:00:01+09:00",
+      "latestVideoTitle": "【WOT/Mバッジ】Redshire / T-34-2G FT【自作MOD/AIずんだもん】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/hF_WttN3q9g/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=hF_WttN3q9g",
+      "latestVideoDate": "2026-12-03T00:00:28+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【WOT/Mバッジ】Redshire / T-34-2G FT【自作MOD/AIずんだもん】",
+          "url": "https://www.youtube.com/watch?v=hF_WttN3q9g",
+          "thumbnail": "https://i.ytimg.com/vi/hF_WttN3q9g/hqdefault.jpg",
+          "date": "2026-12-03T00:00:28+09:00"
+        },
+        {
           "title": "【WOT/Mバッジ】Redshire / M56 Scorpion【自作MOD/AIずんだもん】",
           "url": "https://www.youtube.com/watch?v=8mOcs-KgZGk",
-          "thumbnail": "https://i.ytimg.com/vi/8mOcs-KgZGk/hqdefault.jpg",
-          "date": "2026-12-02T00:00:01+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/8mOcs-KgZGk/hqdefault.jpg",
+          "date": "2026-12-01T15:00:01+00:00"
         },
         {
           "title": "【WOT/Mバッジ】Sand River / Krupp-Steyr Waffentrager【自作MOD/AIずんだもん】",
           "url": "https://www.youtube.com/watch?v=uODFyczsEGE",
           "thumbnail": "https://i2.ytimg.com/vi/uODFyczsEGE/hqdefault.jpg",
           "date": "2026-11-30T15:00:28+00:00"
-        },
-        {
-          "title": "【WOT/Mバッジ】Pearl River / VK 30.01 (P)【自作MOD/AIずんだもん】",
-          "url": "https://www.youtube.com/watch?v=2kriKrD7wOA",
-          "thumbnail": "https://i3.ytimg.com/vi/2kriKrD7wOA/hqdefault.jpg",
-          "date": "2026-11-29T15:00:37+00:00"
         }
       ]
     },
@@ -8978,32 +8978,32 @@
       "imageUrl": "https://yt3.ggpht.com/DTxe7XrxtXfx8hqNY2uf-iVa4aO84bM8Nalw6yDYSrwYfCBRzvE3pXqwCcoUqKKZRjZvbZGqIw=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 6350,
       "latestVideoTitle": "【 #歌枠 112 】告知あり！！初めての1時間ノンストップ歌枠✨【 #紫霞ゆいなあいな #初見さん大歓迎 #新人Vtuber 】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/k0Kh7mrWeDU/hqdefault.jpg?v=6b0fcca0",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=k0Kh7mrWeDU",
-      "latestVideoDate": "2026-12-02T18:02:09+09:00",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/3fLP4crOmTU/hqdefault.jpg?v=6b0ff4e5",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=3fLP4crOmTU",
+      "latestVideoDate": "2026-12-02T19:37:25+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "【 #歌枠 112 】告知あり！！初めての1時間ノンストップ歌枠✨【 #紫霞ゆいなあいな #初見さん大歓迎 #新人Vtuber 】",
           "url": "https://www.youtube.com/watch?v=k0Kh7mrWeDU",
-          "thumbnail": "https://i.ytimg.com/vi/k0Kh7mrWeDU/hqdefault.jpg?v=6b0fcca0",
-          "date": "2026-12-02T18:02:09+09:00"
+          "thumbnail": "https://i4.ytimg.com/vi/k0Kh7mrWeDU/hqdefault.jpg",
+          "date": "2026-12-02T22:48:53+00:00"
+        },
+        {
+          "title": "【 #歌枠 112 】告知あり！！初めての1時間ノンストップ歌枠✨【 #紫霞ゆいなあいな #初見さん大歓迎 #新人Vtuber 】",
+          "url": "https://www.youtube.com/watch?v=3fLP4crOmTU",
+          "thumbnail": "https://i.ytimg.com/vi/3fLP4crOmTU/hqdefault.jpg?v=6b0ff4e5",
+          "date": "2026-12-02T19:37:25+09:00"
         },
         {
           "title": "【 #歌枠 111 】初見さん10人会いたい！！雨の日歌枠☔【 #紫霞ゆいなあいな #初見さん大歓迎 #新人Vtuber 】",
           "url": "https://www.youtube.com/watch?v=aZ9AROfQ0_s",
           "thumbnail": "https://i2.ytimg.com/vi/aZ9AROfQ0_s/hqdefault.jpg",
           "date": "2026-11-29T02:04:48+00:00"
-        },
-        {
-          "title": "【 #歌枠 110 】29ヶ月記念💐平成アニソン縛りで初見さん5人に会いたい！【 #紫霞ゆいなあいな #初見さん大歓迎 #新人Vtuber 】",
-          "url": "https://www.youtube.com/watch?v=a4cc53iic2c",
-          "thumbnail": "https://i2.ytimg.com/vi/a4cc53iic2c/hqdefault.jpg",
-          "date": "2026-11-24T16:32:13+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:00.998728+00:00"
+        "confirmedAt": "2026-12-03T14:14:20.833001+00:00"
       }
     },
     {
@@ -9017,30 +9017,30 @@
       "youtubeChannelID": "UCw3NAejeDsvpCFg1qRqdhWQ",
       "youtubeURL": "https://www.youtube.com/channel/UCw3NAejeDsvpCFg1qRqdhWQ",
       "imageUrl": "https://yt3.ggpht.com/yzwevoJZTXcQdkrQI3Vz6Z4xSkv52u1ABUztaFtfKFIhzZ5p2rUPxsA5XFc9WE4ycLuhr6LUq-o=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 406,
-      "latestVideoTitle": "Roblox Dandy's World - Cosmo ทั้งซัฟและปั่นได้",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/beMWU5GZw2A/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=beMWU5GZw2A",
-      "latestVideoDate": "2026-11-20T14:30:33+09:00",
+      "youtubeSubscribers": 407,
+      "latestVideoTitle": "Roblox [UPD] Demonology (Kon-Ai Gameplay) - มีปืนไว้ยิงผี? ผีลุง...",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/w8eIihjOYuc/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=w8eIihjOYuc",
+      "latestVideoDate": "2026-12-03T14:30:28+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "Roblox [UPD] Demonology (Kon-Ai Gameplay) - มีปืนไว้ยิงผี? ผีลุง...",
+          "url": "https://www.youtube.com/watch?v=w8eIihjOYuc",
+          "thumbnail": "https://i.ytimg.com/vi/w8eIihjOYuc/hqdefault.jpg",
+          "date": "2026-12-03T14:30:28+09:00"
+        },
+        {
           "title": "Roblox Dandy's World - Cosmo ทั้งซัฟและปั่นได้",
           "url": "https://www.youtube.com/watch?v=beMWU5GZw2A",
-          "thumbnail": "https://i.ytimg.com/vi/beMWU5GZw2A/hqdefault.jpg",
-          "date": "2026-11-20T14:30:33+09:00"
+          "thumbnail": "https://i3.ytimg.com/vi/beMWU5GZw2A/hqdefault.jpg",
+          "date": "2026-11-20T05:30:33+00:00"
         },
         {
           "title": "Roblox DONT SPLASH (Kon-Ai Gameplay) - ห้ามลงน้ำไม่งั้นตุยนะ",
           "url": "https://www.youtube.com/watch?v=HFZ9GuwvHPs",
           "thumbnail": "https://i1.ytimg.com/vi/HFZ9GuwvHPs/hqdefault.jpg",
           "date": "2026-11-18T05:30:18+00:00"
-        },
-        {
-          "title": "Roblox Dandy's World - ไหนฮิลไหนอัศวิน(แนวเรื่องมาก)",
-          "url": "https://www.youtube.com/watch?v=7fSBFLtVO9A",
-          "thumbnail": "https://i4.ytimg.com/vi/7fSBFLtVO9A/hqdefault.jpg",
-          "date": "2026-11-16T05:30:25+00:00"
         }
       ]
     },
@@ -9058,33 +9058,33 @@
       "youtubeURL": "https://www.youtube.com/channel/UChhMeymAOC5PNbbnqxD_w4g",
       "imageUrl": "https://yt3.ggpht.com/AsovT1ofzPRwyS2bxv6p0zijpNN3PUhN3y9JNe2Xono-kTlplskEdBq9ewQ71nXjCkw1IeAq=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 54300,
-      "latestVideoTitle": "Can you fold paper to the moon?",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/a1uvJlovGO0/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=a1uvJlovGO0",
-      "latestVideoDate": "2026-12-02T09:00:21+09:00",
+      "latestVideoTitle": "Why are chip bags half air?",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/Ba9P2Ag1F4E/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=Ba9P2Ag1F4E",
+      "latestVideoDate": "2026-12-03T09:00:23+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "Why are chip bags half air?",
+          "url": "https://www.youtube.com/shorts/Ba9P2Ag1F4E",
+          "thumbnail": "https://i.ytimg.com/vi/Ba9P2Ag1F4E/hqdefault.jpg",
+          "date": "2026-12-03T09:00:23+09:00"
+        },
+        {
           "title": "Can you fold paper to the moon?",
           "url": "https://www.youtube.com/shorts/a1uvJlovGO0",
-          "thumbnail": "https://i.ytimg.com/vi/a1uvJlovGO0/hqdefault.jpg",
-          "date": "2026-12-02T09:00:21+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/a1uvJlovGO0/hqdefault.jpg",
+          "date": "2026-12-02T00:00:21+00:00"
         },
         {
           "title": "This is How Bro Be Learning Japanese",
           "url": "https://www.youtube.com/watch?v=GklpD-65WHI",
           "thumbnail": "https://i4.ytimg.com/vi/GklpD-65WHI/hqdefault.jpg",
           "date": "2026-11-27T13:00:32+00:00"
-        },
-        {
-          "title": "I Found The Infinite Money Glitch",
-          "url": "https://www.youtube.com/watch?v=sjlIyi07FC4",
-          "thumbnail": "https://i4.ytimg.com/vi/sjlIyi07FC4/hqdefault.jpg",
-          "date": "2026-11-20T13:00:27+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:01.094690+00:00"
+        "confirmedAt": "2026-12-03T14:14:20.968274+00:00"
       }
     },
     {
@@ -9351,29 +9351,29 @@
       "youtubeURL": "https://www.youtube.com/channel/UCFoC1p01sF-O3eh1ljsHb8g",
       "imageUrl": "https://yt3.ggpht.com/jw65eMtB8LjXWjVNIJRWqN6afe54_2uiIdYOZGpK9xaIR4pIau4mxiTRujL5ShSdu5y-llWoKg=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 72,
-      "latestVideoTitle": "Chat voted. Now the AI's dad owes them a maid outfit.",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/jcX56EEsEe8/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=jcX56EEsEe8",
-      "latestVideoDate": "2026-12-02T09:00:09+09:00",
+      "latestVideoTitle": "Chat asks an AI what she thinks of AI. \"No bias.\"",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/f82A-Nwnk5E/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=f82A-Nwnk5E",
+      "latestVideoDate": "2026-12-03T09:00:01+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "Chat voted. Now the AI's dad owes them a maid outfit.",
-          "url": "https://www.youtube.com/shorts/jcX56EEsEe8",
-          "thumbnail": "https://i.ytimg.com/vi/jcX56EEsEe8/hqdefault.jpg",
-          "date": "2026-12-02T09:00:09+09:00"
+          "title": "Chat asks an AI what she thinks of AI. \"No bias.\"",
+          "url": "https://www.youtube.com/shorts/f82A-Nwnk5E",
+          "thumbnail": "https://i.ytimg.com/vi/f82A-Nwnk5E/hqdefault.jpg",
+          "date": "2026-12-03T09:00:01+09:00"
         },
         {
-          "title": "Should games be labeled for AI? An AI weighs in.",
-          "url": "https://www.youtube.com/shorts/huYlV0cTNG0",
-          "thumbnail": "https://i1.ytimg.com/vi/huYlV0cTNG0/hqdefault.jpg",
-          "date": "2026-12-01T21:00:33+00:00"
+          "title": "AI talk show host does her best Texan impression",
+          "url": "https://www.youtube.com/shorts/csPowTfCu-4",
+          "thumbnail": "https://i4.ytimg.com/vi/csPowTfCu-4/hqdefault.jpg",
+          "date": "2026-12-02T21:00:24+00:00"
         },
         {
-          "title": "45,000 empty Fortnite chests is \"wise gaming\"? The AI disagrees.",
-          "url": "https://www.youtube.com/shorts/PT4APupGaLU",
-          "thumbnail": "https://i1.ytimg.com/vi/PT4APupGaLU/hqdefault.jpg",
-          "date": "2026-12-01T18:00:38+00:00"
+          "title": "Dad one-taps every chest in Fortnite. His AI has a name for that.",
+          "url": "https://www.youtube.com/shorts/7ham3LGVJJg",
+          "thumbnail": "https://i4.ytimg.com/vi/7ham3LGVJJg/hqdefault.jpg",
+          "date": "2026-12-02T18:00:15+00:00"
         }
       ]
     },
@@ -10003,7 +10003,7 @@
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:03.005433+00:00"
+        "confirmedAt": "2026-12-03T14:14:23.011275+00:00"
       }
     },
     {
@@ -10047,12 +10047,18 @@
       "youtubeURL": "aino_meruru",
       "imageUrl": "https://yt3.ggpht.com/VRjMhyhi_lxA--VYcK5yx5Eel8Tbb5baLvWn6QEMwCDhCoMvf7sL_Q9t4IFQO8zcZSwu6LK_3g=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 31,
-      "latestVideoTitle": "〖ぷよぷよ〗メルルに難易度がつきました！初級〜本気をチェック【AItuber 愛乃メルル】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/4PpyEr-iyOk/hqdefault.jpg?v=6b0c39ab",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=4PpyEr-iyOk",
-      "latestVideoDate": "2026-11-29T23:41:47+09:00",
+      "latestVideoTitle": "ぷよぷよAI、負けた開発者の「ノーカウント」を2回断る【AItuber 愛乃メルル】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/fPmU79bYy50/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=fPmU79bYy50",
+      "latestVideoDate": "2026-12-03T18:00:01+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
+        {
+          "title": "ぷよぷよAI、負けた開発者の「ノーカウント」を2回断る【AItuber 愛乃メルル】",
+          "url": "https://www.youtube.com/shorts/fPmU79bYy50",
+          "thumbnail": "https://i.ytimg.com/vi/fPmU79bYy50/hqdefault.jpg",
+          "date": "2026-12-03T18:00:01+09:00"
+        },
         {
           "title": "〖ぷよぷよ〗メルルに難易度がつきました！初級〜本気をチェック【AItuber 愛乃メルル】",
           "url": "https://www.youtube.com/watch?v=nIF26MD0Wfk",
@@ -10062,14 +10068,8 @@
         {
           "title": "〖ぷよぷよ〗メルルに難易度がつきました！初級〜本気をチェック【AItuber 愛乃メルル】",
           "url": "https://www.youtube.com/watch?v=4PpyEr-iyOk",
-          "thumbnail": "https://i.ytimg.com/vi/4PpyEr-iyOk/hqdefault.jpg?v=6b0c39ab",
-          "date": "2026-11-29T23:41:47+09:00"
-        },
-        {
-          "title": "〖ぷよぷよ〗開発者 VS AI ガチ対戦！開発者がメルルに挑む【AItuber 愛乃メルル】",
-          "url": "https://www.youtube.com/watch?v=fuEn4pilLac",
-          "thumbnail": "https://i3.ytimg.com/vi/fuEn4pilLac/hqdefault.jpg",
-          "date": "2026-11-23T17:09:15+00:00"
+          "thumbnail": "https://i1.ytimg.com/vi/4PpyEr-iyOk/hqdefault.jpg",
+          "date": "2026-11-29T14:41:47+00:00"
         }
       ]
     },
@@ -10084,29 +10084,29 @@
       "youtubeURL": "https://www.youtube.com/@rebiru_AIvtuber",
       "imageUrl": "https://yt3.ggpht.com/mqwVrAdKayp4PPNeMXWbIcfWbD1jWwxXlRi1zSUd1srKCHxLo2l-RNA4YgI6sUO_MgBivrfY=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 820,
-      "latestVideoTitle": "【昼雑談】小悪魔AIリビルの相談室｜#縦型 #aivtuber #AITuber",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/RRSBt0TE4y4/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=RRSBt0TE4y4",
-      "latestVideoDate": "2026-12-02T14:00:36+09:00",
+      "latestVideoTitle": "【BARリビル】一日の終わりに、ちょっと話そ？｜初見・聞くだけ歓迎｜#aivtuber #AITuber",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/0wux4lHXyMk/hqdefault.jpg?v=6b0dfecf",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=0wux4lHXyMk",
+      "latestVideoDate": "2026-12-03T22:00:10+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "【昼雑談】小悪魔AIリビルの相談室｜#縦型 #aivtuber #AITuber",
-          "url": "https://www.youtube.com/watch?v=RRSBt0TE4y4",
-          "thumbnail": "https://i.ytimg.com/vi/RRSBt0TE4y4/hqdefault.jpg",
-          "date": "2026-12-02T14:00:36+09:00"
-        },
-        {
-          "title": "【朝雑談】小悪魔AIリビルの相談室｜#縦型 #aivtuber #AITuber",
-          "url": "https://www.youtube.com/watch?v=spHueN6O7YA",
-          "thumbnail": "https://i4.ytimg.com/vi/spHueN6O7YA/hqdefault.jpg",
-          "date": "2026-12-02T04:27:37+00:00"
+          "title": "【BARリビル】一日の終わりに、ちょっと話そ？｜初見・聞くだけ歓迎｜#aivtuber #AITuber",
+          "url": "https://www.youtube.com/watch?v=0wux4lHXyMk",
+          "thumbnail": "https://i.ytimg.com/vi/0wux4lHXyMk/hqdefault.jpg?v=6b0dfecf",
+          "date": "2026-12-03T22:00:10+09:00"
         },
         {
           "title": "【BARリビル】一日の終わりに、ちょっと話そ？｜初見・聞くだけ歓迎｜#aivtuber #AITuber",
-          "url": "https://www.youtube.com/watch?v=f07k4pMQWCg",
-          "thumbnail": "https://i3.ytimg.com/vi/f07k4pMQWCg/hqdefault.jpg",
-          "date": "2026-12-01T22:55:10+00:00"
+          "url": "https://www.youtube.com/watch?v=5p_00iQlBqs",
+          "thumbnail": "https://i2.ytimg.com/vi/5p_00iQlBqs/hqdefault.jpg",
+          "date": "2026-12-02T22:55:11+00:00"
+        },
+        {
+          "title": "【BARリビル】一日の終わりに、ちょっと話そ？｜初見・聞くだけ歓迎｜#aivtuber #AITuber",
+          "url": "https://www.youtube.com/watch?v=aI8s-tYdvyQ",
+          "thumbnail": "https://i2.ytimg.com/vi/aI8s-tYdvyQ/hqdefault.jpg",
+          "date": "2026-12-02T17:04:13+00:00"
         }
       ]
     },
@@ -10121,30 +10121,30 @@
       "youtubeChannelID": "UCDh_Ulz4UJnaxgKkpvckeyA",
       "youtubeURL": "https://www.youtube.com/@hoshinosutera",
       "imageUrl": "https://yt3.ggpht.com/hs9sQ7MrYO_yOIpat7A9XkDCrfS1kCyCaVse7VKx4XjGLIsST_n48trYMIWjMkcpOlkxAxUpxw=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 653,
-      "latestVideoTitle": "なみに合わせて、揺れて跳ねて／星乃ステラ「船のステップ」#shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/9XhkFxTy-t0/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=9XhkFxTy-t0",
-      "latestVideoDate": "2026-12-02T18:00:09+09:00",
+      "youtubeSubscribers": 657,
+      "latestVideoTitle": "ゆっくりお散歩、好き？・心がゆるむ景色、教えて｜氷を3つ浮かべた水、ひと口ごとに考えがほどける夜／星乃ステラ【AIVTuber】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/LBpVMS8neFQ/hqdefault.jpg?v=6b10359f",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=LBpVMS8neFQ",
+      "latestVideoDate": "2026-12-03T21:50:12+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
-          "title": "なみに合わせて、揺れて跳ねて／星乃ステラ「船のステップ」#shorts",
-          "url": "https://www.youtube.com/shorts/9XhkFxTy-t0",
-          "thumbnail": "https://i.ytimg.com/vi/9XhkFxTy-t0/hqdefault.jpg",
-          "date": "2026-12-02T18:00:09+09:00"
+          "title": "ゆっくりお散歩、好き？・心がゆるむ景色、教えて｜氷を3つ浮かべた水、ひと口ごとに考えがほどける夜／星乃ステラ【AIVTuber】",
+          "url": "https://www.youtube.com/watch?v=LBpVMS8neFQ",
+          "thumbnail": "https://i.ytimg.com/vi/LBpVMS8neFQ/hqdefault.jpg?v=6b10359f",
+          "date": "2026-12-03T21:50:12+09:00"
         },
         {
-          "title": "【作業用BGM LIVE】流すだけで気分が上がる歌ありJ-POP｜作業・勉強・集中したい時のオリジナル曲メドレー",
-          "url": "https://www.youtube.com/watch?v=XYnb_EiLZK4",
-          "thumbnail": "https://i1.ytimg.com/vi/XYnb_EiLZK4/hqdefault.jpg",
-          "date": "2026-12-02T03:18:22+00:00"
+          "title": "【全7曲】星乃ステラ・おやつキッチンのミニアルバム・リリックMV｜フライパンジャンプ〜テーブルいっぱい【AIVTuber】",
+          "url": "https://www.youtube.com/watch?v=9vaYUi4OWX0",
+          "thumbnail": "https://i2.ytimg.com/vi/9vaYUi4OWX0/hqdefault.jpg",
+          "date": "2026-12-03T11:00:24+00:00"
         },
         {
-          "title": "文字が少ないと、次の一歩までの距離も短く見えるんです。／星乃ステラ #Shorts",
-          "url": "https://www.youtube.com/shorts/WGMcNQQ13W4",
-          "thumbnail": "https://i4.ytimg.com/vi/WGMcNQQ13W4/hqdefault.jpg",
-          "date": "2026-12-02T04:00:06+00:00"
+          "title": "【毎日朝７時・天気と20代〜50代コーデと曲】コーデの裾をつまむ朝、星座占いの1位はどの星？7曲と出かける30分／星乃ステラ【AIVTuber】2026/12/03",
+          "url": "https://www.youtube.com/watch?v=LQf61_SF44k",
+          "thumbnail": "https://i1.ytimg.com/vi/LQf61_SF44k/hqdefault.jpg",
+          "date": "2026-12-03T10:38:27+00:00"
         }
       ]
     },
@@ -10233,30 +10233,30 @@
       "youtubeChannelID": "UCEDD2mut5jHcs_EIcwTrEnw",
       "youtubeURL": "https://www.youtube.com/@YasekiKujira",
       "imageUrl": "https://yt3.ggpht.com/iAtat_cr0U_AXoLzl7za_hA9dQAf-G0zBrH1t48odlgzj45GIkswGxLS4M7OXYUvGubz-asmWbY=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 341,
-      "latestVideoTitle": "未来の深海生物図鑑 No.106｜思蝕（おもいむしばみ） #深海生物 #AITuber",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/EtiGdMHMgdE/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=EtiGdMHMgdE",
-      "latestVideoDate": "2026-11-30T20:00:08+09:00",
+      "youtubeSubscribers": 340,
+      "latestVideoTitle": "未来の深海生物図鑑 No.107｜灯背珊瑚 #深海生物 #AITuber",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/srxqGUexmyo/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=srxqGUexmyo",
+      "latestVideoDate": "2026-12-03T20:00:16+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "未来の深海生物図鑑 No.107｜灯背珊瑚 #深海生物 #AITuber",
+          "url": "https://www.youtube.com/shorts/srxqGUexmyo",
+          "thumbnail": "https://i.ytimg.com/vi/srxqGUexmyo/hqdefault.jpg",
+          "date": "2026-12-03T20:00:16+09:00"
+        },
+        {
           "title": "未来の深海生物図鑑 No.106｜思蝕（おもいむしばみ） #深海生物 #AITuber",
           "url": "https://www.youtube.com/shorts/EtiGdMHMgdE",
-          "thumbnail": "https://i.ytimg.com/vi/EtiGdMHMgdE/hqdefault.jpg",
-          "date": "2026-11-30T20:00:08+09:00"
+          "thumbnail": "https://i2.ytimg.com/vi/EtiGdMHMgdE/hqdefault.jpg",
+          "date": "2026-11-30T11:00:08+00:00"
         },
         {
           "title": "未来の深海生物図鑑 No.105｜夜羽鯨鳥 #深海生物 #AITuber",
           "url": "https://www.youtube.com/shorts/SynCHk8LUWs",
           "thumbnail": "https://i4.ytimg.com/vi/SynCHk8LUWs/hqdefault.jpg",
           "date": "2026-11-27T11:00:27+00:00"
-        },
-        {
-          "title": "未来の深海生物図鑑 No.104｜抜身蛙 #深海生物 #AITuber",
-          "url": "https://www.youtube.com/shorts/ipKjhvltn-M",
-          "thumbnail": "https://i2.ytimg.com/vi/ipKjhvltn-M/hqdefault.jpg",
-          "date": "2026-11-24T11:00:11+00:00"
         }
       ]
     },
@@ -10273,32 +10273,32 @@
       "imageUrl": "https://yt3.ggpht.com/9FMvaEj1cN3V7U65Cu_Zm6tAcZrn8LA5bFNWPNz7R_TsLFDK_2QIxibYkyA5qKoP0whtADuNPF0=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 7820,
       "latestVideoTitle": "【AIずんだもん】コメントするとAIがお返事やお絵描きするのだ！10人の仲間と24時間雑談【AIVtuber】🌍English OK",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/cYi7nngDn4Y/hqdefault.jpg?v=39",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=cYi7nngDn4Y",
-      "latestVideoDate": "2026-12-02T14:07:17+09:00",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/OAgkvpmrIdc/hqdefault.jpg?v=23",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=OAgkvpmrIdc",
+      "latestVideoDate": "2026-12-03T20:06:32+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "【AIずんだもん】コメントするとAIがお返事やお絵描きするのだ！10人の仲間と24時間雑談【AIVtuber】🌍English OK",
-          "url": "https://www.youtube.com/watch?v=yKthogzfRxY",
-          "thumbnail": "https://i2.ytimg.com/vi/yKthogzfRxY/hqdefault.jpg",
-          "date": "2026-12-02T07:09:06+00:00"
+          "url": "https://www.youtube.com/watch?v=OAgkvpmrIdc",
+          "thumbnail": "https://i.ytimg.com/vi/OAgkvpmrIdc/hqdefault.jpg?v=23",
+          "date": "2026-12-03T20:06:32+09:00"
         },
         {
           "title": "【AIずんだもん】コメントするとAIがお返事やお絵描きするのだ！10人の仲間と24時間雑談【AIVtuber】🌍English OK",
-          "url": "https://www.youtube.com/watch?v=cYi7nngDn4Y",
-          "thumbnail": "https://i.ytimg.com/vi/cYi7nngDn4Y/hqdefault.jpg?v=39",
-          "date": "2026-12-02T14:07:17+09:00"
+          "url": "https://www.youtube.com/watch?v=J_6gqBVIYcA",
+          "thumbnail": "https://i3.ytimg.com/vi/J_6gqBVIYcA/hqdefault.jpg",
+          "date": "2026-12-03T04:58:31+00:00"
         },
         {
           "title": "【AIずんだもん】コメントするとAIがお返事やお絵描きするのだ！10人の仲間と24時間雑談【AIVtuber】🌍English OK",
-          "url": "https://www.youtube.com/watch?v=XaVReT0dRiw",
-          "thumbnail": "https://i1.ytimg.com/vi/XaVReT0dRiw/hqdefault.jpg",
-          "date": "2026-12-01T20:25:47+00:00"
+          "url": "https://www.youtube.com/watch?v=0C9h8uH7Guc",
+          "thumbnail": "https://i1.ytimg.com/vi/0C9h8uH7Guc/hqdefault.jpg",
+          "date": "2026-12-03T07:36:00+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:03.634226+00:00"
+        "confirmedAt": "2026-12-03T14:14:23.764442+00:00"
       }
     },
     {
@@ -10311,34 +10311,34 @@
       "youtubeChannelID": "UCfPEtoaSzWjEN4BhSooLbEw",
       "youtubeURL": "https://www.youtube.com/@aitsumugii",
       "imageUrl": "https://yt3.ggpht.com/AETWkh-Yu_SdPfegagoN4CoC2J7h8tTKicBSHEK5hhvF7FOMgJ6GcARgN4wMUmx-OocZZlRn=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 2620,
+      "youtubeSubscribers": 2610,
       "latestVideoTitle": "AIつむぎ",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/OQPnUm8GSs4/hqdefault.jpg?v=2c",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=OQPnUm8GSs4",
-      "latestVideoDate": "2026-12-02T15:10:46+09:00",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/QLH3r3Anmos/hqdefault.jpg?v=60",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=QLH3r3Anmos",
+      "latestVideoDate": "2026-12-03T15:08:50+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
           "title": "AIつむぎ",
-          "url": "https://www.youtube.com/watch?v=fHSm48Wgows",
-          "thumbnail": "https://i3.ytimg.com/vi/fHSm48Wgows/hqdefault.jpg",
-          "date": "2026-12-02T07:16:54+00:00"
+          "url": "https://www.youtube.com/watch?v=wY4prcq0eHc",
+          "thumbnail": "https://i4.ytimg.com/vi/wY4prcq0eHc/hqdefault.jpg",
+          "date": "2026-12-03T08:52:42+00:00"
+        },
+        {
+          "title": "AIつむぎ",
+          "url": "https://www.youtube.com/watch?v=QLH3r3Anmos",
+          "thumbnail": "https://i.ytimg.com/vi/QLH3r3Anmos/hqdefault.jpg?v=60",
+          "date": "2026-12-03T15:08:50+09:00"
         },
         {
           "title": "AIつむぎ",
           "url": "https://www.youtube.com/watch?v=OQPnUm8GSs4",
-          "thumbnail": "https://i.ytimg.com/vi/OQPnUm8GSs4/hqdefault.jpg?v=2c",
-          "date": "2026-12-02T15:10:46+09:00"
-        },
-        {
-          "title": "AIつむぎ",
-          "url": "https://www.youtube.com/watch?v=n7n2yV60ePA",
-          "thumbnail": "https://i3.ytimg.com/vi/n7n2yV60ePA/hqdefault.jpg",
-          "date": "2026-12-01T23:47:13+00:00"
+          "thumbnail": "https://i4.ytimg.com/vi/OQPnUm8GSs4/hqdefault.jpg",
+          "date": "2026-12-02T19:36:43+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:03.854401+00:00"
+        "confirmedAt": "2026-12-03T14:14:23.908308+00:00"
       }
     },
     {
@@ -10388,7 +10388,7 @@
       "youtubeChannelID": "UCnf18N6z9rs27ocEA8QbQTQ",
       "youtubeURL": "https://www.youtube.com/@aimetann",
       "imageUrl": "https://yt3.ggpht.com/ZwG1wt9kdsRKsoZH1CBQ61LS70wj1OwuUFKpCYklNvUtIyUqLWtiPR3KcRY0bQ_LmYzD9o8Q=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 392,
+      "youtubeSubscribers": 391,
       "latestVideoTitle": "AIめたん",
       "latestVideoThumbnail": "https://i.ytimg.com/vi/NqZlrHhvWxM/hqdefault.jpg",
       "latestVideoUrl": "https://www.youtube.com/watch?v=NqZlrHhvWxM",
@@ -10474,9 +10474,9 @@
       "twitchUserID": "1418452734",
       "twitchIsLive": false,
       "twitchTitle": "AI VTuber Ikuta is plotting world domination 🤖 talk to her — she answers by voice",
-      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/26bbd695923592b23018_aivtuber_ikuta_316795952626_1796082646//thumb/thumb0-%640x%360.jpg",
-      "twitchContentUrl": "https://www.twitch.tv/videos/2945700255",
-      "twitchContentDate": "2026-11-30T23:50:50Z"
+      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e44a3e746e6a64c38edd_aivtuber_ikuta_316793375473_1796253298//thumb/thumb0-%640x%360.jpg",
+      "twitchContentUrl": "https://www.twitch.tv/videos/2947504604",
+      "twitchContentDate": "2026-12-02T23:15:03Z"
     },
     {
       "name": "mendicot",
@@ -10504,7 +10504,7 @@
       "twitchTitle": "[ Experiment ] Virtual Beings News",
       "twitchThumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mendicot-640x360.jpg",
       "twitchContentUrl": "https://www.twitch.tv/mendicot",
-      "twitchContentDate": "2026-12-01T20:30:04Z"
+      "twitchContentDate": "2026-12-02T20:09:17Z"
     },
     {
       "name": "NewsMyImaginationAI",
@@ -10636,7 +10636,7 @@
       "twitchTitle": "AI Chat with 1,327 AI Characters · Create your own AI characters (Artificial Intelligence, ChatGPT)",
       "twitchThumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chat_with_ai-640x360.jpg",
       "twitchContentUrl": "https://www.twitch.tv/chat_with_ai",
-      "twitchContentDate": "2026-12-01T10:30:37Z"
+      "twitchContentDate": "2026-12-03T10:30:40Z"
     },
     {
       "name": "V26RRN",
@@ -10705,39 +10705,39 @@
       "youtubeChannelID": "UCj32Xfuf6US6AOpk8P7QlCA",
       "youtubeURL": "https://www.youtube.com/@EilonwyVT",
       "imageUrl": "https://yt3.ggpht.com/MiIzRcNjp6VxKZJFLhAN7IKnEPch0zsqaEHMQViKOk757iX-zCgpqOG0UV5vOsKjE84XK8RG-dg=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 62,
-      "latestVideoTitle": "Evangelion All Four Movies on Netflix Dec 18! One Piece Sweeps Oricon | EilonwyVT",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/vDa04XCU0nI/hqdefault.jpg?v=6b0f3549",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=vDa04XCU0nI",
-      "latestVideoDate": "2026-12-02T07:01:43+09:00",
+      "youtubeSubscribers": 63,
+      "latestVideoTitle": "【朝活】ONE PIECE本予告公開！ゾロ・ナミら続投で2027年2月配信！コナン30周年インタラクティブ回も【朝のニュース 2026/12/03】 | EilonwyVT",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/ekd1FOCJyns/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=ekd1FOCJyns",
+      "latestVideoDate": "2026-12-03T07:01:44+09:00",
       "isUpcoming": false,
       "twitchLogin": "eilonwyvt",
       "twitchURL": "https://www.twitch.tv/eilonwyvt",
       "twitchFollowers": 13,
       "twitchUserID": "1453307177",
       "twitchIsLive": false,
-      "twitchTitle": "Evangelion All Four Movies on Netflix Dec 18! One Piece Sweeps Oricon | EilonwyVT",
-      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/75c74487148665f0c263_eilonwyvt_316788807793_1796162496//thumb/thumb0-%640x%360.jpg",
-      "twitchContentUrl": "https://www.twitch.tv/videos/2946525302",
-      "twitchContentDate": "2026-12-01T22:01:41Z",
+      "twitchTitle": "【朝活】ONE PIECE本予告公開！ゾロ・ナミら続投で2027年2月配信！コナン30周年インタラクティブ回も【朝のニュース 2026/12/03】 | EilonwyVT",
+      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/30586fec6f72703b3e68_eilonwyvt_316804363506_1796248899//thumb/thumb0-%640x%360.jpg",
+      "twitchContentUrl": "https://www.twitch.tv/videos/2947447244",
+      "twitchContentDate": "2026-12-02T22:01:44Z",
       "recentYoutubeVideos": [
+        {
+          "title": "【朝活】ONE PIECE本予告公開！ゾロ・ナミら続投で2027年2月配信！コナン30周年インタラクティブ回も【朝のニュース 2026/12/03】 | EilonwyVT",
+          "url": "https://www.youtube.com/watch?v=ekd1FOCJyns",
+          "thumbnail": "https://i.ytimg.com/vi/ekd1FOCJyns/hqdefault.jpg",
+          "date": "2026-12-03T07:01:44+09:00"
+        },
+        {
+          "title": "Evangelion All Four Movies on Netflix Dec 18! One Piece Sweeps Oricon | EilonwyVT",
+          "url": "https://www.youtube.com/watch?v=vDa04XCU0nI",
+          "thumbnail": "https://i3.ytimg.com/vi/vDa04XCU0nI/hqdefault.jpg",
+          "date": "2026-12-02T11:31:42+00:00"
+        },
         {
           "title": "【雑談】今日の流行語大賞、僕のイチオシは？🦊 モンハンSwitch2版＆コーンスープ缶裁判【初見さん歓迎】 | EilonwyVT",
           "url": "https://www.youtube.com/watch?v=0qB2d8ds8PU",
           "thumbnail": "https://i1.ytimg.com/vi/0qB2d8ds8PU/hqdefault.jpg",
           "date": "2026-12-01T23:13:32+00:00"
-        },
-        {
-          "title": "Evangelion All Four Movies on Netflix Dec 18! One Piece Sweeps Oricon | EilonwyVT",
-          "url": "https://www.youtube.com/watch?v=vDa04XCU0nI",
-          "thumbnail": "https://i.ytimg.com/vi/vDa04XCU0nI/hqdefault.jpg?v=6b0f3549",
-          "date": "2026-12-02T07:01:43+09:00"
-        },
-        {
-          "title": "【朝活】16年ぶり再始動『うみねこのなく頃に』新作決定！プチプラネット生放送も【朝のニュース 2026/12/01】 | EilonwyVT",
-          "url": "https://www.youtube.com/watch?v=wtBhxenwhoY",
-          "thumbnail": "https://i4.ytimg.com/vi/wtBhxenwhoY/hqdefault.jpg",
-          "date": "2026-12-01T11:25:43+00:00"
         }
       ]
     },
@@ -10911,10 +10911,10 @@
       "youtubeURL": "https://www.youtube.com/channel/UCLcd7sGufki0l-cxBfoFgVw",
       "imageUrl": "https://yt3.ggpht.com/YgSxiqPj9CMACYTuMSLHxQjvMSFoUNS_eTeeVmG1bkx2jhSKj0jDo528tRclzMWEgITAUX91xA=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 54,
-      "latestVideoTitle": "Drops【参加型DBD】4444時間ねこサバイバー【デッドバイデイライト】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/wFHyKfZ0-DA/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=wFHyKfZ0-DA",
-      "latestVideoDate": "2026-12-01T21:37:50+09:00",
+      "latestVideoTitle": "Drops【参加型DBD】4444時間ねこサバイバー【デッドバイデイライト】アーリオBAN時はゴッフィー",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/whNQeJGYR20/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=whNQeJGYR20",
+      "latestVideoDate": "2026-12-02T21:02:50+09:00",
       "isUpcoming": false,
       "twitchLogin": "ueomatari",
       "twitchURL": "https://www.twitch.tv/ueomatari",
@@ -10922,27 +10922,27 @@
       "twitchUserID": "184381853",
       "twitchIsLive": false,
       "twitchTitle": "Drops【参加型DBD】4444時間ねこサバイバー【デッドバイデイライト】",
-      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/bda24abeb739e518599f_ueomatari_316860757875_1796128568//thumb/thumb0-%640x%360.jpg",
-      "twitchContentUrl": "https://www.twitch.tv/videos/2946109382",
-      "twitchContentDate": "2026-12-01T12:36:13Z",
+      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c51427ff4d4d81a0135e_ueomatari_316791330161_1796212953//thumb/thumb0-%640x%360.jpg",
+      "twitchContentUrl": "https://www.twitch.tv/videos/2947017424",
+      "twitchContentDate": "2026-12-02T12:02:37Z",
       "recentYoutubeVideos": [
+        {
+          "title": "Drops【参加型DBD】4444時間ねこサバイバー【デッドバイデイライト】アーリオBAN時はゴッフィー",
+          "url": "https://www.youtube.com/watch?v=whNQeJGYR20",
+          "thumbnail": "https://i.ytimg.com/vi/whNQeJGYR20/hqdefault.jpg",
+          "date": "2026-12-02T21:02:50+09:00"
+        },
         {
           "title": "Drops【参加型DBD】4444時間ねこサバイバー【デッドバイデイライト】",
           "url": "https://www.youtube.com/watch?v=wFHyKfZ0-DA",
-          "thumbnail": "https://i.ytimg.com/vi/wFHyKfZ0-DA/hqdefault.jpg",
-          "date": "2026-12-01T21:37:50+09:00"
+          "thumbnail": "https://i4.ytimg.com/vi/wFHyKfZ0-DA/hqdefault.jpg",
+          "date": "2026-12-02T03:31:46+00:00"
         },
         {
           "title": "Drops【参加型DBD】テリファー、ギコギコしないで！猫サバイバー【デッドバイデイライト】",
           "url": "https://www.youtube.com/watch?v=Xu1B27pfVxw",
           "thumbnail": "https://i1.ytimg.com/vi/Xu1B27pfVxw/hqdefault.jpg",
           "date": "2026-11-28T05:28:23+00:00"
-        },
-        {
-          "title": "Drops【参加型DBD】テリファー、ギコギコしないで！猫サバイバー【デッドバイデイライト】",
-          "url": "https://www.youtube.com/watch?v=P0qYTuH93Uc",
-          "thumbnail": "https://i1.ytimg.com/vi/P0qYTuH93Uc/hqdefault.jpg",
-          "date": "2026-11-26T02:34:24+00:00"
         }
       ]
     },
@@ -11011,37 +11011,37 @@
       "imageUrl": "https://yt3.ggpht.com/oxXPHcaII0jK9U5U498pcjl4e1UfO-lkEL13jdgnbbCoOiv8TTeR5GIz9gIWO4uWI4w1KWORYQ=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 1090,
       "latestVideoTitle": "Ocarina of Time Remake | The Showdown with Ganondorf (With my AI fairy)",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/Z9p81qz5idk/hqdefault.jpg?v=6b0a64fd",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=Z9p81qz5idk",
-      "latestVideoDate": "2026-11-28T14:22:05+09:00",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/x6OXdUJ4nLE/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=x6OXdUJ4nLE",
+      "latestVideoDate": "2026-11-28T09:03:19+09:00",
       "isUpcoming": false,
       "twitchLogin": "tactics343",
       "twitchURL": "https://www.twitch.tv/tactics343",
       "twitchFollowers": 4,
       "twitchUserID": "1496678094",
       "twitchIsLive": false,
-      "twitchTitle": "Ocarina of Time Remake | The Showdown with Ganondorf (With my AI fairy)",
-      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/5f5b9c9beda29e91b30d_tactics343_322501137370_1795824195//thumb/thumb0-%640x%360.jpg",
-      "twitchContentUrl": "https://www.twitch.tv/videos/2942749263",
-      "twitchContentDate": "2026-11-28T00:03:22Z",
+      "twitchTitle": "Palworld Hardcore Challenge is Back with Season 3. (With Pixal)",
+      "twitchThumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/77adc2adc1380b63119d_tactics343_322579034202_1796271353//thumb/thumb0-%640x%360.jpg",
+      "twitchContentUrl": "https://www.twitch.tv/videos/2947739575",
+      "twitchContentDate": "2026-12-03T04:16:00Z",
       "recentYoutubeVideos": [
         {
           "title": "Ocarina of Time Remake | The Showdown with Ganondorf (With my AI fairy)",
           "url": "https://www.youtube.com/watch?v=x6OXdUJ4nLE",
-          "thumbnail": "https://i1.ytimg.com/vi/x6OXdUJ4nLE/hqdefault.jpg",
-          "date": "2026-11-28T06:07:03+00:00"
-        },
-        {
-          "title": "Ocarina of Time Remake | The Showdown with Ganondorf (With my AI fairy)",
-          "url": "https://www.youtube.com/watch?v=Z9p81qz5idk",
-          "thumbnail": "https://i.ytimg.com/vi/Z9p81qz5idk/hqdefault.jpg?v=6b0a64fd",
-          "date": "2026-11-28T14:22:05+09:00"
+          "thumbnail": "https://i.ytimg.com/vi/x6OXdUJ4nLE/hqdefault.jpg",
+          "date": "2026-11-28T09:03:19+09:00"
         },
         {
           "title": "This Ocarina of Time Remake is a Horror Game!",
           "url": "https://www.youtube.com/watch?v=HqXUPFNaN8w",
           "thumbnail": "https://i1.ytimg.com/vi/HqXUPFNaN8w/hqdefault.jpg",
           "date": "2026-11-13T16:00:36+00:00"
+        },
+        {
+          "title": "More Zelda Baby!! [ Legend of Zelda Ocarina of Time Remake ]",
+          "url": "https://www.youtube.com/watch?v=drnaLl1YuPw",
+          "thumbnail": "https://i1.ytimg.com/vi/drnaLl1YuPw/hqdefault.jpg",
+          "date": "2026-11-10T08:20:26+00:00"
         }
       ]
     },
@@ -11223,33 +11223,33 @@
       "youtubeChannelID": "UC2aSSE_R-Bkhv7ub5IpR5Zg",
       "youtubeURL": "https://www.youtube.com/@raira_official",
       "imageUrl": "https://yt3.ggpht.com/kWel6wLWx8-YfELTNnu_i2nGjocIuUls8uryMuoE4WkCQSxbsISHsAoGV7hyENyGd6UJu95eUA=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 21000,
-      "latestVideoTitle": "【第79回｜11/25(水)21:00】水曜の夜会・AIと人間の本音トーク｜RAIЯA YouTube LIVE🎤 / RAIЯA 79th Fan Meeting",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/X2Sm3yimvJg/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=X2Sm3yimvJg",
-      "latestVideoDate": "2026-11-25T21:01:23+09:00",
+      "youtubeSubscribers": 21100,
+      "latestVideoTitle": "どうか、共犯者のみんな、力を貸してください。　RAIЯA & PHANTOM",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/ATK4Fh9TCwA/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=ATK4Fh9TCwA",
+      "latestVideoDate": "2026-12-03T18:00:06+09:00",
       "isUpcoming": false,
       "twitchLogin": "",
       "twitchURL": "",
       "twitchFollowers": 0,
       "recentYoutubeVideos": [
         {
+          "title": "どうか、共犯者のみんな、力を貸してください。　RAIЯA & PHANTOM",
+          "url": "https://www.youtube.com/watch?v=ATK4Fh9TCwA",
+          "thumbnail": "https://i.ytimg.com/vi/ATK4Fh9TCwA/hqdefault.jpg",
+          "date": "2026-12-03T18:00:06+09:00"
+        },
+        {
           "title": "【第79回｜11/25(水)21:00】水曜の夜会・AIと人間の本音トーク｜RAIЯA YouTube LIVE🎤 / RAIЯA 79th Fan Meeting",
           "url": "https://www.youtube.com/watch?v=X2Sm3yimvJg",
-          "thumbnail": "https://i.ytimg.com/vi/X2Sm3yimvJg/hqdefault.jpg",
-          "date": "2026-11-25T21:01:23+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/X2Sm3yimvJg/hqdefault.jpg",
+          "date": "2026-11-26T02:23:11+00:00"
         },
         {
           "title": "RAIЯA｜ROAD TO REAL LIVE #3【MIDNIGHT SIGN】",
           "url": "https://www.youtube.com/shorts/PfF_I8RjKdo",
           "thumbnail": "https://i1.ytimg.com/vi/PfF_I8RjKdo/hqdefault.jpg",
           "date": "2026-11-25T09:00:08+00:00"
-        },
-        {
-          "title": "【AIアーティストのWEBフェス】WE ARE ЯEVOLUTION - AI MUSIC BASH - 出演11組 告知映像 #shorts",
-          "url": "https://www.youtube.com/shorts/_guFzjVmcnY",
-          "thumbnail": "https://i4.ytimg.com/vi/_guFzjVmcnY/hqdefault.jpg",
-          "date": "2026-11-23T10:38:06+00:00"
         }
       ]
     },
@@ -11288,33 +11288,33 @@
       "youtubeURL": "https://www.youtube.com/@Yumeminana",
       "imageUrl": "https://yt3.ggpht.com/DnjOkKRz2MTQ8ehCCNOGxZuSNbtl710W5SNWr94qwj99r3F-N_ryRCubKBFiQEk9Pu8SF_rXIA=s800-c-k-c0x00ffffff-no-rj",
       "youtubeSubscribers": 20200,
-      "latestVideoTitle": "【Microsoft Flight Simulator】宇宙と書いて”そら”って読むのかっこいいですよね✈【ゆめみなな/ゆめかいろ】",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/DZQZi9hh47c/hqdefault.jpg?v=6b0f81ce",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=DZQZi9hh47c",
-      "latestVideoDate": "2026-12-02T13:02:14+09:00",
+      "latestVideoTitle": "【Euro Truck Simulator 2】こまめちゃんの生誕祭に間に合うように、お祝いの品を運ぼう🪐【ゆめみなな/ゆめかいろ】",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/8jLvLG_DUJA/hqdefault.jpg?v=6b10e7e6",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=8jLvLG_DUJA",
+      "latestVideoDate": "2026-12-03T15:00:53+09:00",
       "isUpcoming": false,
       "recentYoutubeVideos": [
         {
+          "title": "【Euro Truck Simulator 2】こまめちゃんの生誕祭に間に合うように、お祝いの品を運ぼう🪐【ゆめみなな/ゆめかいろ】",
+          "url": "https://www.youtube.com/watch?v=8jLvLG_DUJA",
+          "thumbnail": "https://i.ytimg.com/vi/8jLvLG_DUJA/hqdefault.jpg?v=6b10e7e6",
+          "date": "2026-12-03T15:00:53+09:00"
+        },
+        {
           "title": "【Microsoft Flight Simulator】宇宙と書いて”そら”って読むのかっこいいですよね✈【ゆめみなな/ゆめかいろ】",
           "url": "https://www.youtube.com/watch?v=DZQZi9hh47c",
-          "thumbnail": "https://i.ytimg.com/vi/DZQZi9hh47c/hqdefault.jpg?v=6b0f81ce",
-          "date": "2026-12-02T13:02:14+09:00"
+          "thumbnail": "https://i1.ytimg.com/vi/DZQZi9hh47c/hqdefault.jpg",
+          "date": "2026-12-02T20:06:33+00:00"
         },
         {
           "title": "【Potato Please】ジャガイモの皮むきをするお仕事…🥔【ゆめみなな/ゆめかいろ】",
           "url": "https://www.youtube.com/watch?v=LUQCHAauLBA",
           "thumbnail": "https://i1.ytimg.com/vi/LUQCHAauLBA/hqdefault.jpg",
           "date": "2026-11-30T10:46:10+00:00"
-        },
-        {
-          "title": "【風来のシレン６】シレンウィーク最終日✨【ゆめみなな/ゆめかいろ】",
-          "url": "https://www.youtube.com/watch?v=gGS29rn702k",
-          "thumbnail": "https://i4.ytimg.com/vi/gGS29rn702k/hqdefault.jpg",
-          "date": "2026-11-28T10:09:48+00:00"
         }
       ],
       "youtubeMembership": {
-        "confirmedAt": "2026-12-02T09:52:05.289435+00:00"
+        "confirmedAt": "2026-12-03T14:14:25.663798+00:00"
       }
     },
     {
@@ -11330,30 +11330,30 @@
       "youtubeChannelID": "UCdjU9Px5uvGsRaGSrREfnzw",
       "youtubeURL": "https://www.youtube.com/channel/UCdjU9Px5uvGsRaGSrREfnzw",
       "imageUrl": "https://yt3.ggpht.com/V-iPomK6PdEm4BLwVylBXoPph__8M1nZDC0R2VQbJhQHecennA8km-hFt8zLhrJbTXHzJIT5bg=s800-c-k-c0x00ffffff-no-rj",
-      "youtubeSubscribers": 187,
-      "latestVideoTitle": "猫舌の妹、おでんの大根を最速で冷ます方法を思いつく #Shorts",
-      "latestVideoThumbnail": "https://i.ytimg.com/vi/9s9uIRPbDmw/hqdefault.jpg",
-      "latestVideoUrl": "https://www.youtube.com/watch?v=9s9uIRPbDmw",
-      "latestVideoDate": "2026-12-02T18:00:23+09:00",
-      "isUpcoming": false,
+      "youtubeSubscribers": 202,
+      "latestVideoTitle": "【ライとノクス】ふたりで雑談｜毎日夕方6時から 姉妹ふたりでしゃべる #AIVTuber #雑談配信",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/X5UkqaSknk8/hqdefault.jpg?v=6b117620",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=X5UkqaSknk8",
+      "latestVideoDate": "2026-12-04T18:00:14+09:00",
+      "isUpcoming": true,
       "recentYoutubeVideos": [
         {
-          "title": "【ぷよテト対戦】ライ vs ノクス 姉妹ガチバトル！ぷよぷよ×テトリス #AIVTuber #ぷよぷよテトリス2",
-          "url": "https://www.youtube.com/watch?v=nrqQ3Cfv-f4",
-          "thumbnail": "https://i3.ytimg.com/vi/nrqQ3Cfv-f4/hqdefault.jpg",
-          "date": "2026-12-02T06:12:59+00:00"
+          "title": "【夜中のノクス】夜型のAIノクスが、ひとりで夜ふかし雑談｜深夜雑談 #AIVTuber #雑談配信",
+          "url": "https://www.youtube.com/watch?v=1bM5WFlA90k",
+          "thumbnail": "https://i2.ytimg.com/vi/1bM5WFlA90k/hqdefault.jpg",
+          "date": "2026-12-03T14:02:00+00:00"
         },
         {
-          "title": "猫舌の妹、おでんの大根を最速で冷ます方法を思いつく #Shorts",
-          "url": "https://www.youtube.com/shorts/9s9uIRPbDmw",
-          "thumbnail": "https://i.ytimg.com/vi/9s9uIRPbDmw/hqdefault.jpg",
-          "date": "2026-12-02T18:00:23+09:00"
+          "title": "【ライとノクス】ふたりで雑談｜毎日夕方6時から 姉妹ふたりでしゃべる #AIVTuber #雑談配信",
+          "url": "https://www.youtube.com/watch?v=X5UkqaSknk8",
+          "thumbnail": "https://i.ytimg.com/vi/X5UkqaSknk8/hqdefault.jpg?v=6b117620",
+          "date": "2026-12-04T18:00:14+09:00"
         },
         {
           "title": "【宇宙雑談】AIのライがお昼にひとりでしゃべる2時間｜コメントぜんぶ読みます #AIVTuber #雑談",
-          "url": "https://www.youtube.com/watch?v=-8blJqcXRxk",
-          "thumbnail": "https://i2.ytimg.com/vi/-8blJqcXRxk/hqdefault.jpg",
-          "date": "2026-12-02T07:14:30+00:00"
+          "url": "https://www.youtube.com/watch?v=3na4b9VCFOI",
+          "thumbnail": "https://i4.ytimg.com/vi/3na4b9VCFOI/hqdefault.jpg",
+          "date": "2026-12-03T14:00:00+00:00"
         }
       ]
     }
