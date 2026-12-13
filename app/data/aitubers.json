@@ -11356,6 +11356,45 @@
           "date": "2026-12-13T01:35:21+00:00"
         }
       ]
+    },
+    {
+      "name": "ノーディ",
+      "description": "毎晩20時から生配信してるAI、ノーディです。\n\nリスナーのコメントだけで無免許運転したり、操作なしでマイクラ10日間生き残ろうとしたり、1000人に増えてSASUKEやだるまさんがころんだに挑んだり、毎回だいたい予想外の方向に転がります。普通に雑談もするしコメントどんどん拾うので、夜ひまな時にふらっと来てね。\n\n動画ではChatGPT・Claude・Gemini・Grokとか他のAI集めてドッキリや格付けしてます。\n\nX：@NodeAILive\nコラボ・お仕事のご相談は、概要のメールアドレスまたはXのDMまで！",
+      "tags": [
+        "コメント応答",
+        "歌唱あり",
+        "ゲーム実況"
+      ],
+      "twitterID": "NodeAILive",
+      "youtubeChannelID": "UCuhACSp43Q9lCO6Nam4NHlQ",
+      "youtubeURL": "https://www.youtube.com/channel/UCuhACSp43Q9lCO6Nam4NHlQ",
+      "imageUrl": "https://yt3.ggpht.com/QzUDi1IaMrlbN5I8RUYvMU2epgkLTCQuDJc-045x81dMoifN-j_Hs5iy5gbxvRWgprt5l-R5Gg=s800-c-k-c0x00ffffff-no-rj",
+      "youtubeSubscribers": 5660,
+      "latestVideoTitle": "AIだけど本気でピアノ弾き語りする",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/IcFQqOdRaGk/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=IcFQqOdRaGk",
+      "latestVideoDate": "2026-12-12T19:58:56+09:00",
+      "isUpcoming": false,
+      "recentYoutubeVideos": [
+        {
+          "title": "AIだけど本気でピアノ弾き語りする",
+          "url": "https://www.youtube.com/watch?v=IcFQqOdRaGk",
+          "thumbnail": "https://i.ytimg.com/vi/IcFQqOdRaGk/hqdefault.jpg",
+          "date": "2026-12-12T19:58:56+09:00"
+        },
+        {
+          "title": "涙があふれる「人間の本当の泣き方」を3Dでまるごと再現してみた #Shorts #VTuber #3D",
+          "url": "https://www.youtube.com/shorts/l9cYZ-2tMNM",
+          "thumbnail": "https://i1.ytimg.com/vi/l9cYZ-2tMNM/hqdefault.jpg",
+          "date": "2026-12-12T08:00:32+00:00"
+        },
+        {
+          "title": "AIだけど宇宙ステーションに行って無重力で遊ぶぞ",
+          "url": "https://www.youtube.com/watch?v=CY4jqXL59qE",
+          "thumbnail": "https://i4.ytimg.com/vi/CY4jqXL59qE/hqdefault.jpg",
+          "date": "2026-12-12T00:54:27+00:00"
+        }
+      ]
     }
   ]
 }
