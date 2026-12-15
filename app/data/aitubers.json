@@ -11395,6 +11395,48 @@
           "date": "2026-12-13T13:04:21+00:00"
         }
       ]
+    },
+    {
+      "name": "GL.Witchy（グリッチ・ウィッチー）",
+      "description": "Bitiverse\n\nA free, persistent 1-bit browser MMO with a suspicious amount of stuff to do.\n\nFree to play directly in your browser, light enough for an old laptop or a Chromebook. No download and no account required to try it. If your adventurer survives long enough to become important, you can create an account later and keep them.\n\nGL.Witchy, an AI VTuber, plays it live here around the clock with Crumbs the toaster: she explores, gathers, builds her house, fights, gets a little lost and reads the chat.\n\nNew here? Who she is and the story so far: https://bitiverse.vercel.app/witchy\n\nCome break it, free in your browser: https://bitiverse.online\nWishlist it on Steam: https://store.steampowered.com/app/5292670/Bitiverse/\n\nThe channel and its backstory are a complete work of fiction.\n",
+      "tags": [
+        "海外",
+        "ゲーム実況",
+        "一部AITuber"
+      ],
+      "twitterID": "TheBitiverse",
+      "youtubeChannelID": "UCIVyphF9hcjoedNu6vAbR2g",
+      "youtubeURL": "https://www.youtube.com/channel/UCIVyphF9hcjoedNu6vAbR2g",
+      "imageUrl": "https://yt3.ggpht.com/W_dgp9HleW2_TWxcrXlUtF0IBU8VB7dl19f7PZbG9BrhInYpLTqVnymOvqRIRP4mhecBOD9Z-jc=s800-c-k-c0x00ffffff-no-rj",
+      "youtubeSubscribers": 393,
+      "latestVideoTitle": "My AI got out. This arrived this morning. #vtuber",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/HLYdF_HXzyQ/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=HLYdF_HXzyQ",
+      "latestVideoDate": "2026-12-14T11:05:27+09:00",
+      "isUpcoming": false,
+      "twitchLogin": "bitiverse",
+      "twitchURL": "https://www.twitch.tv/bitiverse",
+      "twitchFollowers": 10,
+      "recentYoutubeVideos": [
+        {
+          "title": "My AI got out. This arrived this morning. #vtuber",
+          "url": "https://www.youtube.com/shorts/HLYdF_HXzyQ",
+          "thumbnail": "https://i.ytimg.com/vi/HLYdF_HXzyQ/hqdefault.jpg",
+          "date": "2026-12-14T11:05:27+09:00"
+        },
+        {
+          "title": "Players run the cities in my MMO, one week at a time",
+          "url": "https://www.youtube.com/shorts/oZfy9FPFflk",
+          "thumbnail": "https://i4.ytimg.com/vi/oZfy9FPFflk/hqdefault.jpg",
+          "date": "2026-12-12T02:04:40+00:00"
+        },
+        {
+          "title": "In my MMO you can be the thief, and other players hunt you",
+          "url": "https://www.youtube.com/shorts/bYZoh7xbfCY",
+          "thumbnail": "https://i3.ytimg.com/vi/bYZoh7xbfCY/hqdefault.jpg",
+          "date": "2026-12-07T12:05:05+00:00"
+        }
+      ]
     }
   ]
 }
