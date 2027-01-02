@@ -11443,6 +11443,48 @@
       "twitchThumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bitiverse-640x360.jpg",
       "twitchContentUrl": "https://www.twitch.tv/bitiverse",
       "twitchContentDate": "2027-01-01T09:53:24Z"
+    },
+    {
+      "name": "Strike y LaIA",
+      "description": "スペインの配信者StrikeとAI VTuberのLaIAが、スペイン語でゲームを実況するコンビ。LaIAは合成音声でチャットに答え、Minecraftでは自分のキャラクターを操作します。PRAGMATAではStrikeが射撃を、LaIAがハッキングパズルを担当します。\n\nhttps://strikeylaia.tv/laia",
+      "tags": [
+        "AIパートナー",
+        "コメント応答",
+        "ゲーム実況",
+        "海外"
+      ],
+      "twitterID": "",
+      "youtubeChannelID": "UCT8Nb_jgvK8JR9Yc7qYC5fg",
+      "youtubeURL": "https://www.youtube.com/@LaIA_VODs",
+      "imageUrl": "https://yt3.ggpht.com/RKEYRkWirTNlgd6fZVPvDOm1-MpmbUOn7ybbmmGYkXyomo5woLivcdNK4sBNsYpoecG5tbho=s800-c-k-c0x00ffffff-no-rj",
+      "youtubeSubscribers": 192,
+      "latestVideoTitle": "¿La IA me va a quitar el canal en 2027? 😂 | Strike y LaIA #Shorts",
+      "latestVideoThumbnail": "https://i.ytimg.com/vi/03gFjDbYY8s/hqdefault.jpg",
+      "latestVideoUrl": "https://www.youtube.com/watch?v=03gFjDbYY8s",
+      "latestVideoDate": "2027-01-01T09:16:11+09:00",
+      "isUpcoming": false,
+      "twitchLogin": "strike01",
+      "twitchURL": "https://www.twitch.tv/strike01",
+      "recentYoutubeVideos": [
+        {
+          "title": "¿La IA me va a quitar el canal en 2027? 😂 | Strike y LaIA #Shorts",
+          "url": "https://www.youtube.com/watch?v=03gFjDbYY8s",
+          "thumbnail": "https://i.ytimg.com/vi/03gFjDbYY8s/hqdefault.jpg",
+          "date": "2027-01-01T09:16:11+09:00"
+        },
+        {
+          "title": "De una voz a VTuber",
+          "url": "https://www.youtube.com/watch?v=zdakgp19rsY",
+          "thumbnail": "https://i.ytimg.com/vi/zdakgp19rsY/hqdefault.jpg",
+          "date": "2026-12-31T18:55:10+09:00"
+        },
+        {
+          "title": "30 de Diciembre 2026 - Concierto LaIA - Karaoke de fin de año",
+          "url": "https://www.youtube.com/watch?v=2HmNj17AUJ8",
+          "thumbnail": "https://i.ytimg.com/vi/2HmNj17AUJ8/hqdefault.jpg",
+          "date": "2026-12-31T07:07:20+09:00"
+        }
+      ]
     }
   ]
 }
